@@ -105,3 +105,11 @@ See `docs/06_data_card.md`. **AcadEmo-Syn** (700 AI-written academic sentences) 
 
 The domain gap motivates collecting real student text (AcadEmo-Text).
 | AcadEmo-Syn test (synthetic, n=174) | 0.62 |
+
+## License
+
+Copyright (c) 2026 Venkata Sushma Perla. All rights reserved.
+
+This repository and its contents are proprietary. Unauthorized copying, modification,
+distribution, publication, or use of this work, in whole or in part, is prohibited
+without prior written permission from the copyright holder.
