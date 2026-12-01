@@ -1,0 +1,395 @@
+Bored|We've done the exact same type of integration problem for three classes straight.
+Bored|ugh the professor is reading word for word from the slides again
+Bored|Is there anything more interesting I can do with this? These exercises are all the same.
+Bored|I already know how for loops work, can we skip ahead please
+Bored|slide 74 and he is still on the introduction 😴
+Bored|This chapter is just definitions after definitions, nothing to actually do.
+Bored|Honestly I zoned out halfway through the video, it was so slow.
+Bored|Another worksheet of 50 identical unit conversion questions. Why.
+Bored|I finished the lab in 10 minutes and now I'm just sitting here.
+Bored|The tutorial keeps repeating what we covered last week.
+Bored|Can you give me something harder? These SQL queries are too basic.
+Bored|I can't make myself care about memorising dates for this history test.
+Bored|this lecture could have been a 5 minute summary
+Bored|Every assignment in this course is the same copy-paste template.
+Bored|We spent the whole hour on how to install Python. I've used it for two years.
+Bored|Not gonna lie, accounting entries are putting me to sleep.
+Bored|Third revision of the same notes and nothing new is going in.
+Bored|The teacher explains each example four times, I'm losing interest.
+Bored|Reading 40 pages of theory with zero examples is so dull.
+Bored|Is this really all we're doing in the lab today? Just copying values?
+Bored|I've watched this concept explained like ten times already, I get it.
+Bored|Practice set 6 is literally practice set 5 with different numbers.
+Bored|sir the basics are clear, can we move to real problems now
+Bored|I keep checking the clock in this class, it drags so much.
+Bored|Organic chemistry naming drills feel endless and pointless.
+Bored|We're still doing hello world programs in week five.
+Bored|Nothing in this module feels relevant to anything I want to do.
+Bored|I could teach this part myself at this point.
+Bored|Watching recorded lectures at 2x and still finding them slow.
+Bored|Ok I've drawn the same circuit diagram fifteen times now.
+Bored|These reading responses are so repetitive, same questions every week.
+Bored|My mind keeps wandering, the material just isn't engaging.
+Bored|Can we do a project instead of more of these textbook questions?
+Bored|this is so monotonous, just plugging numbers into one formula
+Bored|I finished the problem set early and there's nothing else to try.
+Bored|The online course is just text walls, I'm skimming everything.
+Bored|Why do we need another quiz on the same three definitions?
+Bored|Yawn. Another session on citation formatting.
+Bored|I already did this topic in 12th, it's very repetitive for me.
+Bored|Group discussion went in circles for an hour, nothing new.
+Bored|I'm not stuck, I'm just tired of doing the same matrix multiplications.
+Bored|Any real-world use for this? Right now it feels pointless.
+Bored|These flashcards are too easy, I get every single one right.
+Bored|I keep scrolling my phone during the lab because there's nothing to do.
+Bored|The pace is so slow that I've started reading ahead out of boredom.
+Bored|Statistics today was just reading out the table values.
+Bored|Feels like we're wasting time on trivial stuff before the real content.
+Bored|Not difficult, just very very boring.
+Bored|I've done this kind of question a hundred times, give me a challenge.
+Bored|the lecture was 2 hours of the same example
+Bored|Writing the same lab report format every week is draining.
+Bored|Grammar drills again. I'm not learning anything from these.
+Bored|I can solve these in my sleep, it's not interesting anymore.
+Bored|We've had four classes on linked lists and it's all repetition.
+Bored|The videos are long and nothing really happens in them.
+Bored|There's no challenge in this assignment at all.
+Bored|meh, more definitions to copy into the notebook
+Bored|I tune out because she just reads the textbook aloud.
+Bored|The questions are too simple to keep me focused.
+Bored|Another 3 hour lab doing titrations we already mastered.
+Bored|This course feels like a rerun of the previous semester.
+Bored|I'm done with the exercises, what else is there? This is dull.
+Bored|honestly the material is fine, it's just so slow and dry
+Bored|I've lost all motivation because every class is the same format.
+Bored|Not confused, just completely disengaged from these exercises.
+Bored|I keep yawning through the derivations, nothing new is happening.
+Bored|The textbook examples are trivial compared to what we already know.
+Bored|We're revising the same topic for the fourth week.
+Bored|Copying code from the board line by line is not teaching me anything.
+Bored|Online quiz was all recall, no thinking needed. Kind of pointless.
+Bored|It's easy but tedious, like filling in a giant table by hand.
+Bored|Can we please do something hands-on? Just listening is so boring.
+Bored|I've read this paragraph five times because it's that dull.
+Bored|Same old bubble sort, same old explanation.
+Bored|Another session where we just watch him type. Riveting.
+Bored|The assignment is just busywork, I'm not learning from it.
+Bored|I find myself doodling the whole lecture, it's that uninteresting.
+Bored|These drills are too basic for where I'm at.
+Bored|Repeating the same proof structure over and over is mind numbing.
+Bored|I wish we would skip the parts everyone already knows.
+Bored|We did 30 questions on percentages. Thirty.
+Bored|its the same thing every lecture, intro, definition, example, done
+Bored|The module is so drawn out, could have been half the length.
+Bored|Reading these case studies feels like a chore with no point.
+Bored|I've mastered this, now it's just repetition for no reason.
+Bored|Another tutorial on basic HTML tags? I'm checked out.
+Bored|The lab instructions are so simple I'm not even thinking.
+Bored|Nothing about this topic grabs my attention at all.
+Bored|Waiting for everyone else to finish while I've been done for ages.
+Bored|These reflections every week feel like filler.
+Bored|Not hard, just dull. Is there an advanced version?
+Bored|Feels like we've been on chapter 2 forever.
+Bored|Today's class was all admin announcements and recap. Wasted hour.
+Bored|I already understand derivatives, the drill sheets are tedious.
+Bored|The tutor keeps going over the basics I already know.
+Bored|I can't stay focused, the topic is so flat and repetitive.
+Bored|It's the fourth time we've been told what an array is.
+Bored|so much reading and none of it feels relevant
+Bored|I'd rather build something than keep doing these toy examples.
+Bored|Same exercises, same answers, same boredom.
+Confident|Finally got recursion! Solved all five problems without help.
+Confident|I think I've nailed the concept of eigenvalues now.
+Confident|Just scored full marks on the mock test 🎉
+Confident|Okay I get how pointers work now, it all clicked.
+Confident|I explained Dijkstra's algorithm to my friend and it made total sense.
+Confident|My code passed all the test cases on the first try.
+Confident|I'm pretty sure I can handle any question on this chapter now.
+Confident|That derivation makes complete sense to me now.
+Confident|Feeling good about tomorrow's quiz, I've practised enough.
+Confident|I solved the hardest question in the problem set by myself.
+Confident|I can finally balance redox equations without checking the notes.
+Confident|Got it, the chain rule is actually simple once you see it.
+Confident|I understand normalisation in databases really well now.
+Confident|I debugged the whole program on my own today, proud of that.
+Confident|The lab worked exactly as predicted, I knew what I was doing.
+Confident|I'm comfortable with integration by parts now.
+Confident|I can write the essay structure easily now that I know the format.
+Confident|Just finished the assignment and I'm sure every answer is right.
+Confident|This topic is my strength now, bring on the exam.
+Confident|I figured out why my circuit wasn't working and fixed it.
+Confident|Thermodynamics finally makes sense, I can do these quickly now.
+Confident|i get it now!! the time complexity is n log n because of the halving
+Confident|I aced the viva, answered every question confidently.
+Confident|Pretty confident about my presentation tomorrow, I know the material.
+Confident|I can now derive the formula instead of memorising it.
+Confident|Solved 20 practice problems and got them all correct.
+Confident|Understood the whole lecture today, no doubts at all.
+Confident|I know exactly how to approach this kind of question now.
+Confident|My model's accuracy improved after I tuned it, I understand why too.
+Confident|Proud of myself, I wrote the whole sorting algorithm from memory.
+Confident|I can explain supply and demand shifts without looking at notes.
+Confident|I think I'm ready for the next level, this feels easy now.
+Confident|Linked lists don't scare me anymore, I can implement them easily.
+Confident|Got 95 in the internal, all that practice paid off.
+Confident|I see the pattern now, every one of these is just a geometric series.
+Confident|My proof was correct, the professor said it was elegant.
+Confident|Feeling really solid on probability after this week.
+Confident|I've got the hang of Git branching now.
+Confident|I understand this well enough to help others in my group.
+Confident|Nailed the titration, my values matched the expected result.
+Confident|That concept is crystal clear now, thanks.
+Confident|Just realised I can solve these in half the time I used to.
+Confident|I'm sure my approach to this question is correct.
+Confident|Everything in this unit fits together for me now.
+Confident|I passed the coding round easily, I knew all the patterns.
+Confident|I can read this research paper and actually follow the maths.
+Confident|My essay got great feedback, I think I've figured out how to argue well.
+Confident|Big O notation finally makes sense, I can analyse any loop now.
+Confident|I'm on top of all the topics for the midterm.
+Confident|I can do these matrix problems without a calculator now.
+Confident|Solved the bonus question too, felt great.
+Confident|Made it! My website is live and working exactly how I wanted.
+Confident|I understand the difference between mitosis and meiosis perfectly now.
+Confident|I've mastered the basics, I'm ready for advanced problems.
+Confident|Totally get how backpropagation works now.
+Confident|I can identify the type of differential equation instantly now.
+Confident|Feeling confident, I revised everything twice and it all stuck.
+Confident|Got the right answer and I know exactly why it's right.
+Confident|Today I helped three classmates with this topic, I really know it.
+Confident|I've cracked the trick to these word problems.
+Confident|I'm sure about this one, the logic is airtight.
+Confident|Hey I finished it and it works perfectly 😄
+Confident|Now I can convert between number systems without any mistakes.
+Confident|My lab report got an A, I understood the experiment fully.
+Confident|I've finally understood how the OSI layers relate to each other.
+Confident|I answered every question in the tutorial correctly.
+Confident|That makes total sense, I can take it from here.
+Confident|I know this material inside out now.
+Confident|I could explain inheritance and polymorphism in my sleep now.
+Confident|Pretty sure I'll do well, the practice tests went great.
+Confident|I've got the formula down and I can apply it to any case.
+Confident|The concept that confused me last week is now easy for me.
+Confident|I can visualise the 3D vectors easily now.
+Confident|My project demo went smoothly, I could answer every question.
+Confident|I solved it a different way from the textbook and it still works.
+Confident|I'm finally good at writing SQL joins.
+Confident|Every step of the proof is clear to me.
+Confident|I think I can teach this chapter now, it's that clear.
+Confident|I'm handling the workload well and understanding everything.
+Confident|Got the hang of hypothesis testing, it's straightforward now.
+Confident|My answers matched the solution key exactly.
+Confident|I've improved so much, these used to take me an hour.
+Confident|Feeling strong on this topic, no weak spots left.
+Confident|I just know how to approach it now, no hesitation.
+Confident|Understood the reasoning, I can apply it to new problems too.
+Confident|The grammar rules finally make sense, I'm writing correctly now.
+Confident|Pretty proud I got this working without looking anything up.
+Confident|I cleared all my doubts and now I'm confident about the exam.
+Confident|I'm comfortable explaining this in the interview.
+Confident|I get why the answer is 42 now and I can show every step.
+Confident|I've got control over this subject now.
+Confident|I compiled, ran and tested it, everything is correct.
+Confident|Electromagnetic induction is easy for me now.
+Confident|Finally! Understood how the stack works during function calls.
+Confident|I'm sure I'll finish the assignment on time, I know what to do.
+Confident|That was easy, I knew every answer.
+Confident|I can solve these questions fast and accurately now.
+Confused|I don't understand why the pointer changes value here.
+Confused|What's the difference between a process and a thread? I'm lost.
+Confused|I read the explanation three times and still don't get it.
+Confused|How did they go from step 3 to step 4 in this derivation?
+Confused|I have a doubt in the second law, why does entropy always increase?
+Confused|Wait, is this a permutation or a combination question?
+Confused|I'm not sure what the question is even asking.
+Confused|Why is the answer negative? I thought it should be positive.
+Confused|The professor used a term I've never heard, what does amortised mean?
+Confused|I'm confused about when to use mean versus median.
+Confused|hmm how does this recursion ever stop
+Confused|Can someone explain what a closure is in JavaScript? I don't get it.
+Confused|I don't see how these two equations are related.
+Confused|Which formula do I use for this problem? There are three that look similar.
+Confused|So is light a wave or a particle? The notes say both and I'm lost.
+Confused|I don't understand the output of this code at all.
+Confused|What does it mean that the limit doesn't exist?
+Confused|I'm lost after the part where they introduced the Laplace transform.
+Confused|I keep mixing up mitosis and meiosis.
+Confused|How is this sentence grammatically correct? It looks wrong to me.
+Confused|Why does my loop run one extra time?
+Confused|I don't get the difference between precision and recall.
+Confused|Not sure how to start this proof, nothing makes sense.
+Confused|What exactly is a p-value telling me?
+Confused|The diagram and the text seem to say different things.
+Confused|I'm confused, is the derivative of e^x really just e^x?
+Confused|Where does this extra 2 come from in the final answer?
+Confused|I don't understand how the hash table handles collisions.
+Confused|Can you explain normalisation again? The 3NF part lost me.
+Confused|I'm unclear on what counts as a primary source for this essay.
+Confused|I don't follow why we take the transpose here.
+Confused|what is the difference between == and === i'm so lost
+Confused|I thought I understood it but this example contradicts what I learned.
+Confused|How do I know which variable is independent?
+Confused|I can't figure out what the axes on this graph represent.
+Confused|Why does adding a catalyst not change the equilibrium?
+Confused|The instructions for the assignment are unclear to me.
+Confused|What's the intuition behind eigenvectors? The definition means nothing to me.
+Confused|I'm confused about how inheritance and interfaces differ.
+Confused|I don't get why this algorithm is O(n squared).
+Confused|Does the current flow from positive to negative or the other way?
+Confused|My answer and the textbook answer are different and I can't see why.
+Confused|What does 'pass by reference' actually mean?
+Confused|I'm lost on how to convert this to a recursive solution.
+Confused|How is this a valid argument? It seems circular to me.
+Confused|I don't understand why we need a base case.
+Confused|Can you clarify what the professor meant by 'invariant'?
+Confused|Why does the price elasticity matter here? I don't get the link.
+Confused|I'm not sure if I should use a t-test or a chi-square test.
+Confused|What does this error message mean? NullPointerException at line 12.
+Confused|Wait, why did we divide by n minus 1 instead of n?
+Confused|I keep getting confused between velocity and acceleration graphs.
+Confused|How does the stack know where to return?
+Confused|Sorry, I didn't understand the second half of the lecture at all.
+Confused|What's the point of the dummy variable in this integral?
+Confused|I'm puzzled by how the enzyme lowers activation energy.
+Confused|Is a function the same thing as a method?
+Confused|I don't understand how they got the free body diagram.
+Confused|which one is the numerator again? I always forget the logic
+Confused|The solution skips a step and I can't work out what it is.
+Confused|I'm confused about the scope of variables inside this function.
+Confused|How can a set be both open and closed?
+Confused|Why are we using a log scale on this chart?
+Confused|I don't see how the conclusion follows from the data.
+Confused|What does the symbol nabla mean in this equation?
+Confused|I'm not clear on how to cite a website in APA.
+Confused|How do I interpret the coefficient in a logistic regression?
+Confused|I followed every step but my answer is still wrong, what am I missing?
+Confused|I don't get what a mutex is for.
+Confused|Why is the time complexity of binary search log n?
+Confused|What does it mean for a matrix to be singular?
+Confused|I'm confused about whether to use active or passive voice in the report.
+Confused|How does this proof by induction actually prove anything?
+Confused|I can't tell which bonds are polar in this molecule.
+Confused|Ma'am, I have a doubt, how did the 5 become a 3 in this step?
+Confused|I don't understand what the question wants: explain or calculate?
+Confused|How do async and await actually work under the hood? I'm lost.
+Confused|I keep misunderstanding the difference between weather and climate questions.
+Confused|What's the difference between a list and a tuple, really?
+Confused|I'm lost on how the Fourier series represents a square wave.
+Confused|Why does the compiler say the variable is undefined when I defined it?
+Confused|I can't understand why the opportunity cost is the next best option.
+Confused|What does 'big theta' mean compared to big O?
+Confused|Not sure I understand the theorem's conditions.
+Confused|I don't understand why this sentence needs a comma.
+Confused|How do you know when a series converges?
+Confused|What's the role of the activation function? I don't see why it's needed.
+Confused|This proof uses a lemma I don't understand.
+Confused|I'm confused, the notes say one thing and the slides say another.
+Confused|Why do we need both TCP and UDP?
+Confused|I'm not following how the matrix represents a rotation.
+Confused|What does 'ceteris paribus' mean in this context?
+Confused|I'm unsure how to set up this word problem as an equation.
+Confused|I don't get where the 1/2 comes from in kinetic energy.
+Confused|Help, I don't understand what a foreign key is.
+Confused|Why does this recursive function return None?
+Confused|What does the dotted line in the UML diagram mean?
+Confused|I don't understand how to balance this equation.
+Confused|I'm confused why my regex doesn't match anything.
+Curious|How does a compiler actually turn my code into machine instructions?
+Curious|Is there a real-world use of eigenvalues outside of exams?
+Curious|I wonder how Google ranks billions of pages so fast.
+Curious|What happens if we apply this algorithm to a graph with negative weights?
+Curious|Could quantum computers break the encryption we just learned about?
+Curious|Why do some languages use garbage collection and others don't?
+Curious|I'd love to know how this theory was discovered in the first place.
+Curious|Are there other ways to prove this theorem?
+Curious|How do neural networks learn to recognise faces?
+Curious|What would happen to the circuit if we doubled the resistance?
+Curious|Is there a deeper reason why e shows up everywhere in maths?
+Curious|Can you recommend something to read more about game theory?
+Curious|How do vaccines train the immune system exactly? I want to know more.
+Curious|I'm curious how databases handle millions of transactions at once.
+Curious|What's beyond calculus? What do mathematicians study next?
+Curious|ooh how would this work in a self-driving car
+Curious|Does this concept connect to anything in physics?
+Curious|I want to explore how this sorting algorithm compares to others.
+Curious|How did people calculate pi before computers?
+Curious|What would the economy look like without interest rates?
+Curious|Can we build a small project using this concept?
+Curious|I wonder why the textbook uses this method instead of the faster one.
+Curious|How does the internet route a message to the other side of the world?
+Curious|Is it possible to make this program run faster? How?
+Curious|What's the history behind the Pythagorean theorem?
+Curious|How does Python manage memory behind the scenes?
+Curious|I'd like to know more about how CRISPR edits genes.
+Curious|What other problems can dynamic programming solve?
+Curious|Why do stars collapse into black holes? I find that fascinating.
+Curious|What are the limits of what AI can learn?
+Curious|Could this chemistry reaction be used to make batteries?
+Curious|Out of curiosity, how do they measure the distance to galaxies?
+Curious|Is there a visual way to understand complex numbers?
+Curious|What if we used a different base instead of base 10?
+Curious|How does encryption keep my WhatsApp messages private?
+Curious|I want to dig deeper into how operating systems schedule processes.
+Curious|Are there any open research problems related to this topic?
+Curious|How do economists actually measure inflation?
+Curious|I'm interested in how this algorithm is used in real companies.
+Curious|What makes some programming languages faster than others?
+Curious|How does the brain store memories? Is it like a computer?
+Curious|Can you show me how this equation is used in engineering?
+Curious|What happens at absolute zero? Does everything stop?
+Curious|I'd like to try implementing this from scratch, where do I start?
+Curious|Why do we use binary and not ternary in computers?
+Curious|How do recommendation systems like Netflix know what I like?
+Curious|Is there a pattern to prime numbers?
+Curious|What's the connection between probability and machine learning?
+Curious|I'm curious whether this proof technique works for other theorems too.
+Curious|How did they figure out the structure of DNA?
+Curious|What does a career using this subject look like?
+Curious|How would you design this system to handle a million users?
+Curious|wait that's cool, does the same thing happen with sound waves?
+Curious|How does GPS know where I am so precisely?
+Curious|Are there languages where this grammar rule doesn't exist?
+Curious|What would happen if gravity were twice as strong?
+Curious|I want to know how they discovered this chemical element.
+Curious|How do search engines understand what I mean, not just what I type?
+Curious|Is there a more elegant way to solve this?
+Curious|How does blockchain actually prevent cheating?
+Curious|What else can we do with Fourier transforms?
+Curious|How do they test whether a new medicine works?
+Curious|What inspired this algorithm? It's so clever.
+Curious|How do video games simulate physics so realistically?
+Curious|Why does this only work for continuous functions? What breaks otherwise?
+Curious|Can we extend this model to more variables?
+Curious|How are compilers themselves written? In which language?
+Curious|I've been reading about topology on my own, how does it relate to this?
+Curious|What would happen if we removed this assumption from the theorem?
+Curious|How do translation apps work so well now?
+Curious|I'm fascinated by how cells know when to divide.
+Curious|Where does this formula come from? I want to understand its origin.
+Curious|How do they make computer chips so small?
+Curious|Can this data structure be used for a spell checker?
+Curious|What do statisticians do when the data isn't normal?
+Curious|How do economists predict recessions?
+Curious|Is it possible to visualise four dimensions?
+Curious|I'd love to see how this concept is used in robotics.
+Curious|What's the most efficient sorting algorithm ever invented?
+Curious|How do you get from this theory to a working product?
+Curious|What causes the northern lights exactly?
+Curious|I'm curious what happens inside the CPU during a single clock cycle.
+Curious|How do languages evolve over time? Is there a rule?
+Curious|Can you suggest a fun project to explore graph algorithms?
+Curious|How do they keep satellites in orbit for years?
+Curious|Is there a link between music and mathematics?
+Curious|How does the stock market decide prices second by second?
+Curious|What else can recursion be used for besides factorials?
+Curious|Why are some materials superconductors?
+Curious|How do large language models predict the next word?
+Curious|What's the story behind why we use the letter x for unknowns?
+Curious|How does a hash function make passwords secure?
+Curious|I wonder if there's a faster way to multiply huge numbers.
+Curious|What's actually happening chemically when bread rises?
+Curious|How do engineers make sure bridges don't collapse?
+Curious|Can you go deeper into why this works, beyond the syllabus?
+Curious|How do antibiotics know which cells to attack?
+Curious|I want to know how operating systems boot up.
+Curious|What would an alternate proof using geometry look like?

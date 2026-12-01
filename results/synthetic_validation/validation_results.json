@@ -1,0 +1,11 @@
+{
+  "n": 105,
+  "agreement_with_intended": {
+    "author": 0.9714285714285714
+  },
+  "kappa_with_intended": {
+    "author": 0.9666666666666667
+  },
+  "fleiss_kappa_between_annotators": NaN,
+  "majority_agrees_with_intended": 0.9714285714285714
+}

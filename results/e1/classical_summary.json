@@ -1,0 +1,158 @@
+{
+  "tfidf_lr": {
+    "temperature": 1.0108634918798967,
+    "val": {
+      "macro_f1": 0.5823137299255616,
+      "accuracy": 0.6032078103207811,
+      "ece_raw": 0.05103763222431529,
+      "ece_calibrated": 0.04936828256410819,
+      "per_class_f1": {
+        "Bored": 0.5455,
+        "Confident": 0.4174,
+        "Confused": 0.5039,
+        "Curious": 0.6059,
+        "Frustrated": 0.6498,
+        "Anxious": 0.7403,
+        "Neutral": 0.6135
+      }
+    },
+    "test_go": {
+      "macro_f1": 0.5869229382998432,
+      "accuracy": 0.6019061583577713,
+      "ece_raw": 0.041589478049392836,
+      "ece_calibrated": 0.03607076809313204,
+      "per_class_f1": {
+        "Bored": 0.0,
+        "Confident": 0.3959,
+        "Confused": 0.5285,
+        "Curious": 0.6048,
+        "Frustrated": 0.6212,
+        "Anxious": 0.7532,
+        "Neutral": 0.6179
+      }
+    },
+    "test_real": {
+      "macro_f1": 0.36578536882261226,
+      "accuracy": 0.5833333333333334,
+      "ece_raw": 0.05883161597185501,
+      "ece_calibrated": 0.05005339380657646,
+      "per_class_f1": {
+        "Bored": 0.0,
+        "Confident": 0.0,
+        "Confused": 0.7183,
+        "Curious": 0.5695,
+        "Frustrated": 0.3284,
+        "Anxious": 0.0,
+        "Neutral": 0.2128
+      }
+    },
+    "test_seed": {
+      "macro_f1": 0.5714160266977605,
+      "accuracy": 0.56,
+      "ece_raw": 0.15153928520697668,
+      "ece_calibrated": 0.15045005310570553,
+      "per_class_f1": {
+        "Bored": 0.4211,
+        "Confident": 0.64,
+        "Confused": 0.6364,
+        "Curious": 0.5714,
+        "Frustrated": 0.5882,
+        "Anxious": 0.0,
+        "Neutral": 0.0
+      }
+    },
+    "test_syn": {
+      "macro_f1": 0.6210893467117697,
+      "accuracy": 0.6206896551724138,
+      "ece_raw": 0.08693506663330576,
+      "ece_calibrated": 0.07502317943856923,
+      "per_class_f1": {
+        "Bored": 0.5,
+        "Confident": 0.6667,
+        "Confused": 0.7059,
+        "Curious": 0.6111,
+        "Frustrated": 0.6522,
+        "Anxious": 0.8444,
+        "Neutral": 0.3673
+      }
+    }
+  },
+  "tfidf_svm": {
+    "temperature": 0.8004978869418827,
+    "val": {
+      "macro_f1": 0.5837099645944287,
+      "accuracy": 0.6206415620641562,
+      "ece_raw": 0.08986895298744431,
+      "ece_calibrated": 0.021847066174367578,
+      "per_class_f1": {
+        "Bored": 0.5263,
+        "Confident": 0.3855,
+        "Confused": 0.5217,
+        "Curious": 0.6077,
+        "Frustrated": 0.6584,
+        "Anxious": 0.7517,
+        "Neutral": 0.6346
+      }
+    },
+    "test_go": {
+      "macro_f1": 0.5977724894279189,
+      "accuracy": 0.6282991202346041,
+      "ece_raw": 0.08896244037494029,
+      "ece_calibrated": 0.0268509749303455,
+      "per_class_f1": {
+        "Bored": 0.0,
+        "Confident": 0.383,
+        "Confused": 0.5263,
+        "Curious": 0.6119,
+        "Frustrated": 0.6473,
+        "Anxious": 0.7733,
+        "Neutral": 0.6448
+      }
+    },
+    "test_real": {
+      "macro_f1": 0.3735488697349162,
+      "accuracy": 0.56,
+      "ece_raw": 0.06827063369162127,
+      "ece_calibrated": 0.06921095817144648,
+      "per_class_f1": {
+        "Bored": 0.0,
+        "Confident": 0.0,
+        "Confused": 0.6977,
+        "Curious": 0.5455,
+        "Frustrated": 0.3846,
+        "Anxious": 0.0,
+        "Neutral": 0.24
+      }
+    },
+    "test_seed": {
+      "macro_f1": 0.5459864494997084,
+      "accuracy": 0.5,
+      "ece_raw": 0.12244545069270926,
+      "ece_calibrated": 0.17414949326861312,
+      "per_class_f1": {
+        "Bored": 0.4706,
+        "Confident": 0.5263,
+        "Confused": 0.6316,
+        "Curious": 0.6667,
+        "Frustrated": 0.4348,
+        "Anxious": 0.0,
+        "Neutral": 0.0
+      }
+    },
+    "test_syn": {
+      "macro_f1": 0.6109301382292767,
+      "accuracy": 0.6091954022988506,
+      "ece_raw": 0.13898977743231755,
+      "ece_calibrated": 0.13522322292712446,
+      "per_class_f1": {
+        "Bored": 0.4615,
+        "Confident": 0.5143,
+        "Confused": 0.7556,
+        "Curious": 0.6377,
+        "Frustrated": 0.6786,
+        "Anxious": 0.8095,
+        "Neutral": 0.4194
+      }
+    }
+  }
+}

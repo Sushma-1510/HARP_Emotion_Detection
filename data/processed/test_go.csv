@@ -1,0 +1,1365 @@
+text,emotion,source,split,go,message_id,original,orig_language,crying_emoticon,lab,task,question_type,cs1qa_split,has_cue,sampled,text_translation,ann_human,ann_llm_openai_gpt-oss-120b,ann_llm_qwen_qwen3.8-27b,label
+"The constant pressure definitely isn't helping. I'm already on anti-depressants, but I am terrified of PPD.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Hhhhhaaarrryyy [NAME]!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Child labor laws are ruining this country,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Wondered 'why doesn't it seem like theyre making any progress' before I realized how short the loop was....,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+My uncle was hit by some kids doing the bird box challenge a few weeks back. It’s ridiculous.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"I think ignoring intentions is ridiculous too, but I also think that only looking at intentions (and at face value) is a bit naive",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Damn [NAME] is KILLING it,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Kids can't have fun anymore...:(,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I wouldn't say age would stop it just lessen the affect of it but probably start to notice it around mid to late 30's.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+That’s her way of saying you aren’t getting the job,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+From that angle his face looks like the big built guy from jersey shore.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I wonder if truly might be work stress. He works long hours at a prestigious law firm. I need to five him more credit.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+And the ability to get time off for all these trips,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Laxatives in brownies. Itching powder in shoes. Remove toilet paper from bathroom. Kill him Sharpie his face when he goes to sleep Put a stink bomb in his booksack Steal his girl.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+No wonder why their logo always looks pissed,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+The only thing wrong with her is her face. Maybe she has a giving personality?,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"I never went back to the post to see if it was BOA, but I’m not surprised if it was. That was my first guess.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Maybe try living a little longer before you talk about things you don't know about, sweaty. NEXT!",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Rematch against UVA, eh? First one to 40 wins!",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I beat my dad,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Excitement for new regulation and taxation in the ancap reddit?!?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"Who was it? I got here after it was deleted, and I'd like to read the comment history.",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Old timbermill. Was that the long payload defense and attack?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Time heals all wounds :). Get this man a ring!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I didn't say it was proof that anything was a scam with no future, perhaps you're projecting.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You got any more of that weed?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I'm talking about statement in 11 july, not 14 july. I think you are confused. I posted 11 july statement",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+“For the holidays” you’ve been in America ages Im guessin..,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+The leader of the revolutionaries would be exploiting the labor of the revolutionaries below him!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Yet, the Blue Bell crowd still worships this half ass ice cream, full of artificial flavors and HFCS.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm not seeing eye patch guy,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Definitely not just on this sub. I keep seeing them on Instagram too.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What happened in his personal life? I know he had a bunch of head injuries; is there more than that?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Omg enough of all the damn hashtags, it’s not 2016 anymore",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+[NAME] doesn't believe in tipping.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm confused. Where did I propose anything? I'm just describing how things currently work and what to consider...,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Idiots are downvoting your correct comment.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I don't feel so financially secure,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+I’ve thrown up,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] damn hippies,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Fuck so obvious,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Oh, I see what you did... Trying to confuse me.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"Just curious, how many supplies did you take?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+That's the laziest bro I've ever seen,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Gulags... Brexiteering. The mental condition where delusional and psychotic thinking occur simultaneously.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""I read it as """"so long suckers"""". That's how those words translated in my mind..""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""Seriously, I spit up my drink reading """"The GOP not the ones threatening children"""". I know a few thousand kids in cages that might disagree. """,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Yes, your trolling is very good. You’re so brave for giving us the opportunity to downvote your sock account to hell.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'd piss right on their floor. Fuck this.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I only eat cronuts cuz I'm sophisticated!,Confident,goemotions,test_go,pride,,,,,,,,,,,,,,,1
+Is she single?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Is that her phone in her back pocket?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+It's too bad that you think helping out the less fortunate is sad and make a joke about it . People like you are the problem.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Hmm, I didn't notice that change ... will pay attention ..",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I don't understand how her hair is 'too light' or how that effects the concealer.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Wow he is... ugly.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+What camouflage?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+His smile is so damn creepy,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"Boy what an accomplishment, so proud!",Confident,goemotions,test_go,pride,,,,,,,,,,,,,,,1
+This is stupid,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Just keep a spray bottle of rubbing alcohol on hand! It melts the ice and doesn't freeze.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I cant wait. I'm curious if it will give us any more insight into the incident other than what we already know.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I know, I know, but CAN YOU BLAME ME FOR BEING NERVOUS",Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+Oof that’s terrible,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+best to add a **/s** ......almost sounds like you're being serious!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"It’s not about the money, it’s all about the love of the game.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Gee...what a guy...,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+So you're saying [NAME] doesn't have a personal vendetta against me?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Lol he was actually roasting OG fans that lick his arse, not [NAME] himself. Take the upvote.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+My favourite is peeing in restrooms and your feet can't touch the floor while sitting on the toilet.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Dilly dilly!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Shut up about the sun! SHUT UP ABOUT THE SUN!!!,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Henlo little alligatrr. ou almost slipped there. OH FUK NO NO NO NO ALIGATRR PLZ DONT EET MEEEEEEEE,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+It was squirting all over my kitchen n the nurse. Who then said oh nicked an artery.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Well, no- the person serving you already provided ID to get the job, so they’ve already confirmed their age",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+For both of you together? The fuck company are you using.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+One dumbass who hasn’t watched Hereditary complaining about meaningless awards on the Internet means... eh. I lost my point. Go watch Hereditary,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Fuck [NAME] pai,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+So you then took that lie and began aggressively cheating on him? Your post history. Wow.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+My mom sent it to me so I knew it was bad but I didn’t realise it was already here,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Resetting a dislocated knee hurts like hell but it feels a lot better immediately after.,Confident,goemotions,test_go,relief,,,,,,,,,,,,,,,1
+"Well i know this much is true, there’s unspoken truth amoung us men, we secretly love hairy vaj. No? Just me?",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Mirror,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Digital Wellbeing,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Also them dealing with mean and petty people especially in school,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I've have a serious fear of getting winded, this video made my balls fall off",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"""""""I will do what I must.""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Whammer!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+My ecology professor hated outdoor cats for that reason. They're extremely destructive animals.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Being lonely without him is far better than being lonely with him. Good line. I'm stealing that one!,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+And people still support him....,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What about from the POTUS?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+She voted against the $700 billion budget last year. Her national security views are kind of hazy overall though. I don't know much about them.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Or just get the fuck out and never look back.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+The other cop left a fucking animal ordinance notice on his patio chair,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Thanks for further justifying my support for Tulsi, Daily Gross.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"ok? dont really know what that has to do with it. [NAME] designs the offense, [NAME] just runs it",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Is anyone forced to work in prison?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Found the militant long time Southwest employee? ...and if not, I am constantly amazed at what random people will get mad about these days.",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I literally got the same bug,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Why is [NAME] smile at the beginning the best part of this whole thing?!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+His sister likes his Cox,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Soooo [NAME] is f**ked,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+It inhales you ignorant octorok,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Does windows xp count as odd or even?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+You have your opinion and I have mine why does that make only one of us a victim?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Like I said previously I realise they weren't commonly called asylum seekers until recently. However that doesn't mean that previously they weren't asylum seekers,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Why is anyone surprised. It has never worked.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Only for a week? You are a great optimist!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+What kind of frankenshoe...,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"What is the $250,000 figure based on?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Well how’d the planters pull this off? Step by step.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Well if you read my other posts you’d know I did try to end it in a responsible mature way and he refused sooo,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I have 3 words. More Material Needed.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+That’s only really annoying if it’s excessively slow,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Why do you feel like you have to figure out what life is alone?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Oh. I have anxiety for her and this conversation.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+SO MUCH.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Your TLDR sucks,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Asides from the max number of choices each share, probably being shamed on the internet",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What makes it ok as it is?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+R&M is still a good show but it's fans have driven it to Fortnite levels of annoyance.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"i’n on a diet for my disease AND to lose weight therefore it cancels out boys, i’m scot free",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What the fuck is this about?,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Is the use of stone that common for the medical field in the UK?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I saw in another thread that the kid had previously pranked the barber, and this was his way of getting back at him.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Guys should also know that not every woman is a size queen. Average doesn't mean substandard, average means just right.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""You forgot to put """"armchair"""" in front of your name.""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+We’re a second half team. We got this. COYG!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Before.revolution can happen in the streets it first has to happen in their minds - Stuck Mojo,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Call your attorney general. 615-741-3491,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I missed that part unfortunately,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Just speak with a Sheffield accent lmao,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+No because it's been a steady decline over 20 months.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Does that work for the WSJ? I haven’t read an article from there in a year.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I provoked by breathing too hard. And yes, I hate that.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"At least he's finally done one thing right. Utter fucking disappointment at every level, by every metric.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Men are the worst.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+That’s an insult!! To fecal matter.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Before he was riding a Bronco he was riding your mom.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Incredibly frustrating.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Don't doubt yourself. They're wrong.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Wonder how he feels about [NAME] now,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I’ve woken up next to some shocking things but just imagine finding the top of a police car in your room.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Why the assumption that Kitchens will turn out better than JBC did? The scenarios seem very similar,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+How is the JC-01 with juul pods. I've heard mixed reviews.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Why GPL instead of AGPL?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""""""You can't stop me"""" Ah yes, those playful words when referring to a sexual act...""",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Get ready for another wasted season,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Stay in bed and binge watch a new show, my suggestion Brooklyn 99",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Do you have any non anecdotal stuff to say or? Also burden of proof is a thing, you made a claim, prove it or fuck off",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+But what’s the point of not having the brakes?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+How can we send money to you?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Idaho lot rather we stop with these amas.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Kick him out. Overgrown baby.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+he's being immature,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] what a dork you are to think the above comment means I am daft to the behavior endured by women for way too long.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+For both of us to be done school. To be in a secure spot financially.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+for full video,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I still maintain the packers were a worse team this year.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Maybe divorce is a little extreme but I really dont know how to Express my feelings, and she doesn't get that",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Help me [NAME] I'm bully in high school for no reason.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Ride in trunk,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Greatest part of that goal is the pique backheel for me. What is he even doing there :)),Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"It's the app, you get daily readings, you can communicate with the other members, reminders, etc, download the app you'll see",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What reason do you have for not already having been prepared?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Triple single son,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Which one?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I dunno. Backhanded compliments in girl world are like professional sports.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+That facial hair....guy just finished playing red dead redemption 2 probably,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I thought they were motor vehicle accidents.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Okay but how about someone who doesn’t believe the Wifi signals are going to kill us?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I am still missing money from a August 2018 withdrawal with no update and no success. Quadriga - give me back my money!,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Is he your source?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+No it isn't. Not much than your OP. You just have nothing outside of your feelings.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME]. Think there’s some controversy over how common that was though,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I do this but but feel better in the end because I use it for procrastination. It's a weird combinational to feel better and worse while cleaning.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Just mild burns and witty comebacks...,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Man of the people....,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Coming for dat golden state ass!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Can holiday just stop fucking shooting? I can’t wait till he gets traded.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+*looks at YouTube comments sections* Um. I'm not so sure.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+A bash that doesn’t guaranty anything? Isn’t that a bad thing I mean it’s one of the complaints of heard about lawbringers shove,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Well, he promised [NAME] it was over and he was out for good, right. So, no.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"On reflection I might've been harsh on [NAME], but Bandai's existence was forgettable like a swing flashback in Naruto.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Tiny long whiny mewl. Hangry doesn’t happen for another 6 hours.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Tell us your story, too, [NAME] :) Sooooo many more details to mine, ooooofffff... i tried to be brief",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I have little to no anxiety and it really helps me when i have to take a test.,Confident,goemotions,test_go,relief,,,,,,,,,,,,,,,1
+"Better ye, make some Pho and use lots of sriracha. Things will definitely get heated.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+It’s a terrible thing when someone who doesn’t let themselves laugh has a reddit account,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Actually maybe the OP is not an INTP, have you thought about that!!",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+TAMAR ESPECIALLY!!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+BCH has mostly stopped doing this too. No one who matters fell for it.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Nice bosses are still just bosses here to exploit you, just to also make you feel bad for, instead of afraid of, defying them",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I don't think playing with her hair would work. Thats just creepy.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Maybe you just enjoy the process of digging? Does it have to be somebody you’re attracted to or have you tried stalking a random person?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Am i missing something or is this an antijoke that doesn't belong here?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Yeah that's what I just got. Fkin annoying.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Let's kill and eat them all. That'll stop those damned animals from deforesting my forests,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Doing my part,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I got bad news for ya'll. I picked Chargers, Colts, Saints, and Cowboys to win. So Eagles might be winning :/",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+It really sucks people are downvoting you just because they were worried about blowing themselves up just like us nova bomb users.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Way too much fuuuck,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"""That's a lot of words to say """"I'm upset that women don't want to date me.""""""",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I’m just worried about his attitude and approach with younger players. Edit-re worded,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+Could be depression with psychotic features. Talk to your doctor asap!,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"I guess there's this, but that's all I can think of.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+>cat beby the fuck is wrong with you,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+When is EVO,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Uh... What's stopping you from just throwing it away?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+And I thought Honda Civics smell bad on the outside!,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Yes! My SO does that, unfortunately the requirements are stricter and I can't :(",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+You can just go to their subreddit and there's a lot of things people are saying that we've been saying all these years.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Does that idiot not realize he's roasting himself by calling [NAME] a bad lawyer? You worked with him for a decade, moron.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Limits... vote yes.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+are your feelings hurt?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I got a lot of withholding to throw me into anxiety.,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+Anyone else feel like [NAME] came dressed as [NAME]?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I feel a sense of unease tbh,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+"Right on [NAME] having a big year, but [NAME] was super disappointing this year.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Your Mom was ruled by [NAME] dynasty that happened to be Macedonian for the next three centuries.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Tl, dr - Take the abuse. Squirming only gets them off more.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+How many surprise Pikachu memes are we gonna have this episode? Like 6?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Ain’t nothin good enough for her,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Watching now. Oh wow we both didn't realize how much we hated this guy. This is one of the most quotable episodes by far.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+What's up with all the gloating.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+[NAME] should worry you.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+So. Fucking. Tone. Deaf.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"How dare you, she's in your flair too!",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Oh I know lol I overdid it w that comparison. The point is singers have shit vocal nights but that doesn’t make them unprofessional. Shit happens.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""In the voice of [NAME] from The Office """"Incorrect. You didn't *Pin* anyone""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+He also stepped in when seabs got suspended in the 2014 playoffs,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Are you fucking serious? That’s a foul??,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Being a nice, interesting person has helped me get a lot of friends but hasn't really gotten me anywhere with regards to women.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"just realized the pic is unrelated kinda, whatever though. proud of me despite my anxiety about puttin myself or there",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Yeah mason wasps are nasty little Tucker’s.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What Internet?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I used to know a guy back in HS, and college. Every male in his family had been struck by lightning, except him.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+TOO. MUCH. HESITATION. [NAME] should've gotten that on net a second earlier,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This article is stupid.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I hate these memes because [NAME] never cared if he did or didn't have a nose.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+BASED AND REDPILLED,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+You've never been to England have you?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I had forgotten it was coming up until I saw this. That us my level of excitement and anticipation.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Yeah this is downright spooky; she's not even using that face mask.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Oh, it's definitely working and that worries me a lot.",Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+He’s going to the Bengals at 11 and I hate it so much,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Fortunately, finding yourself and deepening your spiritual connection with the world only takes about 4 days in a beach hut with a thatched roof.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What was the end result of this?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Ah, good old single level LAX. I barely remember it except traffic was a nightmare.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Which one is he playing?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+America will lose. You are mentally-deranged and the enemy.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Same old b.s.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Less than 75 years ago my grandparents had swastikas burned on their front lawn in South Carolina after fleeing from Germany.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I haven’t read the Quran and I doubt you have either so I can’t agree or disagree with this statement.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Been off since November 29th. I would rather be working and making money. Home gets boring,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Someone tell me how to feel about this,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"If you’re a solo player, then I understand...",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Nah the highest voted stories on nosleep these days are about sexual abuse or something along those lines,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+It really do be like that,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"yeah I figured, that's actually incredibly annoying. that only flies because they don't care about bf4 anymore? time to start favoriting servers I guess",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+If a greedy and powerful few can make a buck they will.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Maybe so. Should I try to ask her about it? I'm worried that will only scare her more,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+The only problem is that what you will never hear pf their relationship through sponsorships.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Situation in chess where it is better not to move or you will end up in a worse position is called Zugzwang.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"No, because asses that hot don't come in trenta",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] will have to redeem himself by getting a hatty. LGP!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Aaaand yard sale!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"You really don't comprehend anything my man, now do you? Goodness gracious the amount of stupidity.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"For I second I thought he was a sophomore learning to drive based on that figure, baby face from a distance and choice of clothing",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+It's also complicated because a lot of videogame media outlets quote him,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+The loading screen has the circle at the bottom that just keeps spinning. I tried uninstalling the app and that didn't work either.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Because they aren't different subspecies,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"You asked if I verified. You set the goal post, not me.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"How did [NAME] just give that beatdown to Attach, the other player was so far away.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+He's messing with my emotions and my fantasy hockey pool....,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Ask him out for a drink.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Lmfao lonzo? That guy is not nba talent. World is gonna spank that ass,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+WHAT!?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I DON'T KNOW WHAT TO DO WITH MY HANDS,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Fuuuuuck. That’s the worst I’ve seen.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+They both have water wings on is she trying to kill them,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+No one drinks Old Style,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"They're off thinking about ways they can avoid topics and deflect more, since they seem so good at that lately.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I honestly predict a riot on the scale of the 2011 ones if we undergo a no-deal brexit - possibly even worse. It's terrifying.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+smell that? desperation. You can smell it.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You know it’s bad when you grab the toothpaste and start reading it,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"It's not free, though. It's ridiculously expensive.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I dont think thats too far off. There are 200k homes in most suburbs.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Oh [NAME]. But I'm sort of confused as to how the pic was taken, sorry if you said it but I'm a bit stupid and tired",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Well someone posted the ingredients in the comments below. I’m still new to the whole vegan thing.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""And ignoring how """"magic"""" works in the same way you support your arguments.""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+NEVER RUNNING FROM A REAL FIGHT!,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+You really shouldn’t just pat wolves you know...,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"""[NAME] was *actually blacklisted* by the """"victims"""" but yeah *he* must have had the power to blacklist *them*... what?""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Except it seems like the constant jerking off about DMC was one of the several things that could have led to them drifting apart.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+why I wonder?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+These refs are remarkably terrible tonight. So are the sabres but wow some terrible calls.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+30 bombs won’t be enough for me to feel good running [NAME] and his career .291 OBP out there every day,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""Tranlated: Wooooo be afraid of the spooky """"shadowban"""" so don't do the thing that gets your message to a wider audience. Smh""",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+r/forhonor leaking again?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Is that bottom trey filled with beer? If so, how did he acquire them?",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I don't drink at all specifically because the next day is sheer terror.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+You can find something sexist or racist or disparaging of some group in just about every movie or tv show.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I had to write in the Swangas. Seems far better than the choices given.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Threatening to drive your sisters into the ocean is illegal. It's called making a terroristic threat or menacing and can cause her to lose access to your sisters,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Have you guys played Vancouver recently or has [NAME] found someone else to cut his hair?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I don't remember, it was all very hazy...",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+This is his speculation or a leak?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"""I'll take PVZ. Your flair: """"Maybe necks time""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Now this REALLY sucks,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"most conservatives have been pissed at cities in Minnesota raising the age to buy tobacco, I guess i'm a little confused on what you are talking about.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+In the letter I told her she was disrespectful and that we will not ask her to housesit again.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You could still pay them... Just saying.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Boomers ruined the world,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Dude this is definitely an exit scam. I went thru the crypsty collapse this feels exactly the same. It shouldn't take 30hrs to get 1btc out.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+They are taking advantage of the fact that you found this thread and realized you have to do is one more day until you get it.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I’m always weirded out whenever I see him without a beard because in my game I got the longest beard I could,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I would say make it NSFW but I won't joke. We don't work here,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Those fingers disturb me the most,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"I don’t cry, either. It’s weird. I think it’s a personality/mentality thing. Just depends on how your brain is wired I think",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+That’s the chelsea board will all know and hate.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+😂😂😂😂😂😂😂😂😂😂😂😂😂 you got the wrong [NAME] —,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+No you are providing more than enough evidence. Post histories do exist. Now fuck off.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Did you even read the post? Literally the first line says she doesn't do anything remotely house wifey.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"""Yep. I did this in uni, got mad respect for holding my """"booze"""". """,Confident,goemotions,test_go,pride,,,,,,,,,,,,,,,1
+Somehow I got banned for replying to a troll. The mods over there have itchy trigger fingers.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Big and smooth as a marble.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] has consistently being volatile. It's just a matter of time until she's being rude to [NAME] again.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Most non immigrants won't do farm work for peanuts either,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"You said it baby, can't wait to see what marvelous wonders the rest of 2019 will bring!",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Left or center is more aesthetically pleasing than right justified.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""And the shit like """"like for [NAME], Ignore for satan""""""",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Dude your source on the school says they would investigate. Not a condemnation. Not in any stretch.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+So then use shotguns?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Luckily for her former therapist maybe she can no longer leave her home.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"> the adventure starts in the year 776 Fuck, wait, really?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"If a woman forces a man's penis into her vagina, that ABSOLUTELY IS a crime. Not sure what you're smoking.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+You really dont have a day off do you,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I have always found them grating,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""I woulda """"sneezed"""" with my drink in my hand and launched it right behind me""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+He’s probably just getting stressed out that it is now getting dark and he lives in the countryside,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What's the streamer's name? I want to find the aftermath of this,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"[NAME], you're annoying. Did [NAME] steal your girl or what? Everytime someone mentions [NAME] on this subreddit, you appear to trash talk him.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+And no fall damage,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Stop giving this idiot attention.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Please dont put words into my mouth.I never said rape isnt a problem.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Bro, he left his team in the middle of the game... idc what argument you have with [NAME] you still left your team.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Is this about [NAME]?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I'm a little disappointed that the tier markings werent' just different shades of green.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Why? I don’t think I’ve ever seen someone not like [NAME] irl or here. Witten I can see though.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Whoever told you that is lying.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Feeling insecure now,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+"""What part of """"Yeah but still"""" do you not understand dude?""",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Because physical contact promotes bonding. Healthy relationships increase both partner's wellbeing. Routine can be frustrating. Especially when you want to try something new.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+She’s clearly hanging at least part way into the space. She’s so dumb,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"May live in Florida, but [NAME], NJ born and raised!!",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This must be what you get angry about when you don’t have any actual problems in your life.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Can you go see her in person?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+How old are you?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+>tfw she was explaining to him what a nuclear explosion would do,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Yeah thank you you ungrateful bast.....,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Oh sorry my bad, didmt know",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Pretty sure you could do that with a cargo ship too, so I'm not sure I buy that argument.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+TFW a sorceror cuts you root and stem and you hear someone's voice in flames as your junk burns.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Leave chicken in a vat of blue dye overnight and you'll lose all the pink,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Girls super-like?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"""As in when totalitarians show up in solidarity with those """"normal"""" people? If you're attracting ANTIFA, you're not normal.""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Kind of strange when one country was nuked and the other wasn't.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'd very much doubt many people believe there was no awareness or complicity.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Right? It’s not like her family seems like they wouldn’t have helped with her son.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Tell [NAME] it was me....,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Exactly. We’re only here for the money, assholes.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+i feel betrayed by the community,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I have no shame in saying I still have my blanket from when I was a child. And a favorite [NAME] plushie.,Confident,goemotions,test_go,pride,,,,,,,,,,,,,,,1
+[NAME] and [NAME]? High five on the cheers tho,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+The jockeys one is amazing I don't know what you're talking about.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+[NAME]: [NAME] is your nephew [NAME]: is this about your dad and bro?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Fuck the haters [NAME] > Everybody,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"I think we should conduct a study and find out, otherwise I don’t know and you don’t either",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Game of the conference season so far and ESPN screws up the stream with only a link to the game in Spanish?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Yeah I know what you meant. Fuck the police, most of them are vile pieces of shit, they deserve every kick in the back they get.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"This seems like a good as time as any to ask, what's some hype super robot stuff to check out? I've only ever seen Gurren.",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+On to the next one!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm sure that's a really important issue to you that consumes your daily life...,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"2nd one resounds with me so much, I rarely realize how little I trust other people to do any task lol",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Has he?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Kinda reminds me of that pluto pic from nasa,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+#RejectingIslam because it is the *ideas* [RELIGION] promotes that turned me away from it.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+It's a tool that idiots install so they can tag users who post in subreddits they disagree with and immediately discount or attack said users,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm not apologizing for it. I just didn't think there was something this blatantly immoral in the new testament.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Damn. As a [NAME] [NAME] I fear who the last Greek restauranteur in this death triangle will be :(,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+She’s gonna spend all her time whining about [NAME],Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Can't wait to see her looks in S11!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+[NAME] might actually be able to pick her up and carry her without huffing and puffing now? 😳😓,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+That looks like food for a 12 year old.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Yeah fuck all of them down votes xD instantly had this run through my head when I saw the post. One of my favorites as well...,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+They did that already,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+i feel like slapping /s after everything sucks the fun out. it's not my fault people are autistic.... /s,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Why? You can tell me all about it.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Yep. In Sixth grade a boy named [NAME] just stabbed me in the stomach with a pencil.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Your friend must have had a horrible time writing papers if adjectives like that were off limits,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Hold up you saying you wouldnt do that to the necromancer?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I don’t know what I’m to say I’ll say it anyway,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+The thing to understand about [NAME] is that he's a complete moron.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+The more I look the worse it gets,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+My opinion is that anyone smart enough would simply not work for [NAME] in the first place.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+r/patrig Edit: looks like someone already cross posted it there. That was fast.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+So kinda like an assistant? Interesting,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Care to explain?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Where did he say he's superior to [NAME], anyway?",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"""BEN """"[NAME]"""" LOVEJOY!""",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+We either bout to get a road win or have another historical collapse,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I would play the fuck out of this game,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+[NAME] $120 million grift allegations in bombshell Forbes report - Business Insider,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Toxic feminism is ti blame,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"""""""Here's your fucking well done with pink in the center [NAME], jsut like youre stupid fucking table wants!""""""",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"""Going for that most hated title with stupid posts from his """"fans """" """,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Not sure how anyone whos been paying attention could,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+what a psycho,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+So what you are saying is that you are not a serious guitarist is you use finger guards?,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+You are fucking retarded,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Nah hes just setting an image.. Hes backed by ps to play this tourny...,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Download it again.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Are you talking about equalization payments? Because BC doesn't get equalization payments.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Wasnt much to ruin.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+FYI… the [NAME] has these in their kitchen in “ That 70s Show.”,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+">While Austin is a great city that should embrace its first major pro franchise, What is this conformist nonsense?",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm afraid I'll pick something else.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+">the decades after WWII That includes 1950. If you want to insult me, read your own fucking post first",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Oh hell yeah,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Not sure if guys like that are better or worse than regular Incels.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I'M MR. [NAME]! HOW DID WE GET ROPED INTO THIS?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+No it’s definitely you. Time for you to grow up.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Pfft, you should see fortnite. I know people who have spent thousands of dollars on llamas and skins.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+>slaps windshield This bad boy can fit so many Leds on it,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I have crowns and I thought I needed a mouth guard but it seems like I don’t anymore.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+You seem pretty upset about this. It's not an email it is a formal filing. It doesn't surprise me you don't understand that though.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+That's not what is being contested here. Telling your kid something like this would certainly make you a bitch.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I find it unfortunate that you use gender-non-conformance as an insult.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Then why isn't he the one wanding people?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Yeah they’d probably want more than [NAME] and [NAME]. [NAME], maybe [NAME] can finesse them too lol",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Too greasy.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+RNG-based access to very important mechanics is frustrating for some people.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Damned asshole trouble maker!! Someone has mummy issues. 👀,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+My jersey has the great number 10 on it!!,Confident,goemotions,test_go,pride,,,,,,,,,,,,,,,1
+WHO WON THIS FIGHT My thoughts: neither side did a good job at explaining their positions and this entire interview was mostly useless,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"America is not a country, it's a fucking business. if you have zero money, no one cares about you.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+[NAME] is known to make a short video hella fucking long. Not many want to see even more people do that. I'll stick to [NAME].,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+What is everybody obsession with trading away young players in this sub?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"""I believe it was the """"Master Batters.""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+how blurry this photo is r/mildlyinfuriating,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Really? How would they know what pharmacy you want to visit?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+ELABORATE plz!!!!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+What kind of behaviour is considered unattractive? I'm pretty clueless when it comes to dating.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Take him to a family holiday and I'm sure your family will do all of the work to hint that you guys should get married.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Where can I get some? These are awesome!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Are you an [NAME] or [NAME]?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What...? That’s some real mental gymnastics to justify him assaulting her,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"It was a terrible, terrible thing to do. He did every day of his time for it, has expressed regret, and has not repeated it.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"I had a friend send me a 3+ hour paranoid conspiracy documentary, zeitgeist I think it was called... Wasted 10 minutes before I noped the fuck out..",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"I tried Guinness the other week and it made me gag, what’s different about it to other beer",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+He'd have to ask his mom,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+They always blab about IQ and other garbage but they have the intelligence of a bag of hammers.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I had no idea it would hit me as hard as it did. It really changed my view.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Why did we have [NAME] that one year shoot against Draymond. I dunno because its entertainment and story lines.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+some people just want attention..lol,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What is normal? It should be tho....,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Every other way sounds wrong. SPR for life.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+That shit sent me on a fucking journey to read.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+What about Governor [NAME]?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I just renewed my license today and they didn't check my proof of address, just looked at my us passport, license, and debit card",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+They are so old and so predictable that they can NOT see how “silly” they look when they post articles like this......,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+And that smilie she gave the fiancé when he sat down with the sandwich....I would be scared if I was him.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"When he puts it in too fast and you don't have time to let your walls expands, this is exactly how it feels...",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+KUBIAK WHY HAVE YOU FORSAKEN US???,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Thats exactly what a J-word would say,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"If everybody put down their camera to help, what would you be doing right now?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Gotta keep losing to make sure 5th is our worst case scenario,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Really worried about NISA translating it, but at this point I don't care any more, as long as we get an english version of it.",Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+"""""""How did they get away from everyone. """"Fillies and gentlecolts,we are gathered here today to honor the nation of England for this Oscar.""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This is gonna get worse before it gets better.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Again it's weed not heroin. Smoke it. Or sell it.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""It' kinda ironic that """"Winners"""" are actually losers (they haven't realised that yet)""",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"bcash is not bitcoin. its a fork if bitcoin, and you brought up [NAME] yourself which is pretty odd considering you think of him as a distraction.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Iirc she's alive but an alcoholic.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+And how long ago was this?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Just get in front of him and stop,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+And you assume they are part of the dominant culture because of the color of their skin. That is self evident racism.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Man up and get yourself a date with a different woman.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] for best actress,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Help, help, I'm being repressed!",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Go play Farmville if you can't keep it up.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Who cares? 2019 season hasn’t even started,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+They had a similar panel last year. It's definitely worth a watch.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Where did I state I wanted to keep Syria going? Is making things up just a usual part of your arguements?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"wasn’t it just reported that the [NAME] report will be “anticlimactic?” Don’t like [NAME], I’m just keeping it real.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+For free? Tell him you ain no prude. You want $100,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+We were all that way when we were 17 too,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Anyone know how I can tune in. Without paying for Blaze Tv subsription. This gonna be good.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+100%. Please ignore him. He's annoying af and survives off attention,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Did you taste it,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+The complete series is on Hulu just finished watching it. Definitely recommend,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"If you can't see how the mass killing of Landlords is related to Communist ideology, there is really no point discussing further.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Why's it called going into 86'ed mode though? I've never heard that before, it's interesting",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Crap. Absolutely missed that when typing my paragraph mountains. Fixed.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Yep just googled it and she’s freezing her eggs and telling EVERYONE how I missed this...who knows,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Those are different, you don't tie that shit to the weakest part, they just stay on there by magic",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Yeah imagine if he had been as efficient as the beginning of the season. We would have at least 2 more.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Plus you forgot the best part... I can hang my hands from an outer vest,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Borrowed time is stupid,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Man, I assumed it was already out and I'd missed it.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"BOUNDARIES. have some boundaries. say no. don't go. this is frustrating to read, honestly. don't do things that you hate doing.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Yikes, maybe [NAME] can pull some [NAME] magic with him",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+These style skins remind me so much of hollow knight,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""I hid there just about everytime. Was often the person complaining about, """"stop dying"""", and, """"hide BEFORE he hits 4 meat"""".""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""No no she was """"[NAME]""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I’m scared of shots, but I’m more scared of dying. What Anti-vaxxers are scared of is autism",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+that offense averaged 20 points a game. the same as this year and look where we are.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+> As long as they dont bother people or start a mess. When are they not?,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"I have already played with one friend, and we get along. But there was another guy i haven't played with before.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""How about texts between them? """"On my way home."""" """"Ok, see you soon.""""""",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Why would I do that?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+That took a turn.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Maybe server related? I've got 2 cars in a low pop server and they work just fine...,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Generally you are still a “teacher” but I’m not sure 100%. I know my instructional coach role is still “teacher” contract/pay.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+We don't have any options. Having said that I think [NAME] should have started.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Chicken and the egg argument. Gun companies don't donate to [NAME] *because* they have gun control on their platform. This goes back decades mind you.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Oh and I forgot to add: he doesn't take your money and become a financial burden on your life,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Probably not, and I'm fine with that. Not exactly the position nor type of person a rebuilding team needs.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+What's where the underwater level is.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Actually there were blacks in the SS. Kind of an odd analogy.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Damn, we need healthy PGs.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Interesting isnt it?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+This hits a little too close to home,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] IS girl number 3,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Oh because all fruiting plants were bred by humans, ok TIL",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Pft, don't kid yourself.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Hands to the back,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+He's not sure it's still relevant.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+It doesn't matter if they are crazy stacked. We definently shouldnt be last in the league.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"It's like an Arts school but with dangerous, easily weaponizable spells being flung all over the place!",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+What's your source for that? Just curious (and yes I know it sounds like a tired contrarian statement).,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+My only issue with private schooling is it discourages those with children in private schools from wanting money to go towards public education.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"That's nothing, before BSE we did horrible things with bone meal animal feed. Cannibal cows.",Confident,goemotions,test_go,pride,,,,,,,,,,,,,,,1
+Just keep going and don't lose hope. Stuff like this can happen all the time to anybody. It's just bad luck,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+It was done before and it was terrible,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+RantGrumps in a damn nutshell,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Then I'll be accused of being a racist.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"0.1% is a 1 in a thousand chance there, dumbass.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Yeah, even though I give it to him that it was confusing that they designed Crysis 1 for PCs that wouldn't come out for like 5 years.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I dont get into politics much but if they want to echo chamber leave them alone it wont change them they will only get more angry,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Apologize to [NAME],Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Well, 1/2 has been done already!",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+We're not exactly short on white homophobes either though.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Right. The mantra at my school is that we don't give grades, kids earn them.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"“Guys watch out, the scary looking kid is coming down the hall”",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Right. He didn't even say a word. I feel like I've seen this before tho.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Well what would make us special? He's vouching for his friend.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"""Same here. I just don't understand how NOBODY at Lucasfilm said during the production, """"Hey maybe this is a bad idea.""""""",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"And then you're stuck on that medication for life, sounds like a scary trade-off.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"making us look like punks, disappointing",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Did the words get unbanned?!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Where were they? I was trying to track them down and couldn’t remember where I saw them.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"The bottom comment: >Passing is the gold standard that determines whether you fit the social role of man or woman. [NAME], how regressive.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Or getting lucky. Most [NAME] have jobs so their must be a way.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I think my worry would be if another dog attacks mine, they wouldn't be able to defend themselves",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Who are these women messaging [NAME]? He looks like a very average-looking teenager.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Is it Amazon brand? Genuine question as I didnt even know those existed,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+how does asperger feel like,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Wer was u wen sec is kill,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Any rap song because I hate it,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+It’s endless the amount of white papers written in the last 3/4 years. Not one has been any good or any use,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Because they're all done by the same, really, really old guy",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Yeah, he does. Just because he draws different conclusions than you doesn't mean he isn't reading [NAME]. Get out of your little bubble.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I dont know.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I'd like to add spontaneously experiencing unending self-loathing because you suddenly remembered that embarrassing thing you did 3 years ago.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I was forced into college and I wasted my gpa :(,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Probably yes. Impossible to say without details. Has he tried giving the bill to his insurance?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Do y’all consider Cadillacs as “luxury” cars similar to Audis, BMW, Lexus ?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+> Out of curiosity have you read The Great Partnership by Lord Rabbi [NAME]? I have not. But I do listen to his parsha podcast.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Don't do that.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I believe the term is grill inspector,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Are they dead? I don’t recall this bit of the Nativity play.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Apparently, you'd want an Alberta with a censor on what we read. Bully for you.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"yep, you don't hate Mondays, you hate capitalism.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"The people that use the image and leave that braindead comment are sheep, nothing more nothing less.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""""""I have been abusive."""" This was before I even realised his narcissistic characteristics. """,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"No particular sauce, I'm just kinda tired of having to search that tiny lil speck of pan for at least 2 minutes before I find it.",Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+"What happened? Did something set you off? THough sometimes we can have good days and bad days, don't let it offset the progress you've made",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Not sure, I'm not good at expressing my feelings, and sometimes I get angry and say things that very hurtful",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+It appears [NAME] has come back as a cat.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I do remember this and wanted nothing more than to kill that guy,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+It is. You generally need 5 down and 5 up to play reliably. Also wired.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Mmmmm tasty 🅱️estrogens,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I've never seen [NAME] dad look this relaxed ever. :D,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Read divorce busting and kill all marriage counselors. As much as it sucks...youve been given a gift by him giving you time.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+The problem is complex but in the 60's til now we where facing major propaganda against marijuana and this stuck to the head of most poeple.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This just reminded me to continue designing that bloody website.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I thought there's a top 5 and they filmed each elimination? What makes you say [NAME] isn't there (though I'd love [NAME] to be),Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Oh, give me a break, it was worded like an insult, clear as a day. A mild one, but still.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+A waste of money to you is not a waste of money for everyone.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Can you imagine being the person in this costume #mascotlivesmatter,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""I honestly don't understand why everyone thinks he needs a rework because he's not """"fun to play"""" in the worst game mode.""",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Ignorance is unfortunately a part of mankind. We are still so Un-evolved,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Praise the [NAME] for REALITY! WOOF!!!!!,Confident,goemotions,test_go,relief,,,,,,,,,,,,,,,1
+So. This is scary as fuck.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Should I watch this? Will it aggravate me?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+tape up those laptop cams y’all,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+oooops... now you tell me???,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+That's a really cheap cop-out for rather common criticism of those games.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Care to share your thought process ?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+A crappy situation... Man oh man...,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"I'm concerned for my fellow redditor. You seem to not be feeling well, and hallucinating. Shall we have a mod come check on you?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"He doesn't actually run a 4.49. It's a little deceiving because he's pretty sneaky, so I can understand you being confused.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+my god quit getting blocked,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+make those damn lazy millennials find a job sooner /s,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Whats your height and weight out of curiosity?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I want to go scuba diving so bad, but swimming in anything bigger than a pool terrifies me.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Maybe [NAME].,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+The original video was debunked. Do you agree or disagree?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""""""are you related?"""" """"No"""" """"Are you <more specific type of related>?""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Because the hierarchy is afraid they’ll get burned.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+So this is what edging feels like,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I didn’t know they ventured outside Facebook,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Living with her, he just might be!",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Ah, that's why they say don't run in the corridor",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"2010. [NAME] being all desperate, [NAME] return. Shit was gold",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+A little too old to be skateboarding,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I’m curious what is their concern and their purpose to be plus-size people influencers regarding the fact that they do not belong to that group?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You always choose mum bro. What are you thinking,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Oh, [NAME], don't bring THAT story up!",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+you in the wrong *childhood*,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Make sure you actually try sativas. Don't just listen to people bsing about Sativa causing paranoia/anxiety etc.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Make sure he gets some glucosamine(!),Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I never really thought of myself as an ex-[RELIGION] until recently, so many no.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+From your username and the fact that you had to type that you’re NOT underage: now feels like you are,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"He's not even HC, he's interim... relax chief",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+i got the auto reply a day ago,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"There's so many! Auntie [NAME] and Dame [NAME] are two of the best. But personally, the bass player from Spiderbait, [NAME].",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""It won't be anything with """"Last"""" in it, because TLJ. But it miiiiight be something with """"Final"""" in it.""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This man looks so much older without the cap,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+You should've smashed his head into it.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"""You know it doesn't use the word """"boycott"""" at all, right?""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+>if your car is so great why do you have to fill it with petrol all the time This is how stupid you sound,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Now you're appropriating the Bullingdon Club's culture.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"The attraction and the action are two separate things, and you know that. No one chooses who they are attracted to. Stop it.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"You spend time in The Donald, do you not understand irony?",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I would have thought so yeah.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+They forgot the part where everyone started clapping.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"True.. but it just seems weird that of all the ways [NAME] could have died in that throne room, he was killed by being cut in half.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""Go look at the top posts of those subs. How far do you have to scroll to get to a """"men are trash"""" post?""",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+You completely missed the point of the meme...,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+She always looks sticky.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"I think they are being sarcastic, notice the /s",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+[NAME] - I misspelt and can’t correct it now,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"I got sucked right back into the vicious cycle of love-bombing, gas-lighting and degradation.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"[NAME] doesn't want to leave St Louis, his family is there and won't move away.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I mean, ya, but this has been his stance for as long as I have been a fan. It isn’t really new for him.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I despise [NAME] and all his cronies,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Them boys smelling even more blood in the water. Rack them fuckin points up boys!,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Nobody is mad about that.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I know it's like this hipster phrase it's so stupid like you're not from the south you dumb motherfuker.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+would be US Biggest error ever,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+They should just give us the cup now and save everyone some time,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Man we are sloppy,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Normally drop n roll. In this case I would remove my clothes because I doubt rolling would help.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I mean everyone already knows what u like so its gonna be weird,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"hard working, alpha male, jackhammer, merciless, insatiable",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Stocks have less market friction...there is also more chaos due to the amount of individuals vying to make money there, compared to here.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+He keeps saying this in my playthrough when that's definitely NOT what I'm doing. I just suck at hunting!!,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+What GDP growth? The one that barely broke 3-4% since 1984 and has dwindled to 1-2% to 0 to negative 1%?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I understand your point. But I’d still rather get some stuff stolen than lose a member of the family.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Everyone’s ageing on here like the milk my flatmate left on the kitchen counter over the holidays,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"The wage, you Fucking troll. But you don't care do you? See your post history.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"I'm struggling to find what you're referring to here, could you maybe add something that points to it?",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Can we all pitch in and buy this place instead of the Baltimore House?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I wouldn't ever make a broad generalization like that. Typical honkies, assuming stuff",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Wow! I’m barely 2 cities over and it isn’t even nearly that cold :o,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"You shouldn't see a lot of lightspamming conquerors, because lightspamming as a conqueror is just begging for a parry.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What u doing dame,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Thats....that's pretty normal...prolly somewhere in the ballpark of 280miles...If you dont have a fuel efficient car its not hard to do.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm not sure I have heard of this. Really interesting.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I mean yeah we were the best counter attacking team. That counter was so disappointing,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"But for real. Like, phones, you guys. Am I right?",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Why do you keep going back the them? Why should care about hillbillies?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Didn't know they were doing matches on smaller pitch in the combine to see how they do with less reaction time. Thought that was interesting.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Maybe she'll finish Wardenclyffe Tower and stop Slappy and his monsters!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Dude this is a repost from [NAME] you can see When you go into the comments,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Oh, what a tangled web we weave When first we practise to deceive!",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"This video was uploaded in October 2013, over five years ago now. This just feels like an unnecessarily inflammatory post for karma to me.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"If we're talking about the person in the middle, that's a man. [NAME].",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+at least it wasn’t the evil [NAME].,Confident,goemotions,test_go,relief,,,,,,,,,,,,,,,1
+"Ok, care to elaborate on what your mysterious link is?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+ok now you are being adorable on purpose i see what youre doing,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What made you so interested in great whites?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Tf is a smartpass+?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+[NAME] better see the floor today,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"And she has ignored every single one of them, as expected of course.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I want to so bad it hurts. I guess I'm just scared.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Da real MVP,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I feel extremely bad for people in this thread who are in any way shape or form relying on the federal government to improve their situation.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"If you sprinkle when you tinkle, be a sweetie and wipe the seatie. #peetoo",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Grim Reaver!!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+death of fear is certain.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+*Hey just noticed..* it's your **1st Cakeday** Spottedgriffin! ^(hug),Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Somebody gettin fired,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Bless u x,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Or just spend ten seconds around some fire and realize that it's super hot.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Can’t stand that dwarfism [NAME] she is so cringe,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+">Shouldn’t the Bible be infallible No. That would be idolatry. Only [NAME] is infallible,",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Because they're having to compete and so we get exposed to the weakest of the bunch.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+The [NAME] did send his only son to score for our Pens! We are REDEEMED!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"if only we could blast this type of stuff out there for everyone to hear, then we might just get get those neo libs to the realization.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Yep, just back to how it was before, but this time with little public support as we are all pissed of with it all",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Wondering why they change it,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+*holy shit* I'm pretty sure the panther thought the same thing,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+^ but she ain’t a traitor,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""""""Moose killed my parents.""""""",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+oh man. it took me so long to figure out what you are saying. its literally [NAME],Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"[NAME] is 110% 24/7/365 all the time Swag, I just can't fathom.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Good for you for shutting that door! You are not responsible for him. He’s a grown ass man who made his own mistakes.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I got mine on the exact same mission!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Yes, I'm just banking on the fact that there will be a bigger idiot than me out there. :-)",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What's does the future hold for you two? You're not happy with him. You deserve better.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Is that what happens is [NAME] route? I chose [NAME] and he only does once.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I’d go [NAME]. [NAME] gets raked on any mistake I throw personally,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+It is certainly interesting.....but is it anything?.....,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I can’t help but notice they didn’t show [NAME], [NAME], or the most dramatic transformation of all, [NAME]",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+nothing special? I drop stuff like this mate,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Me, joining in everyone in the room saying it when she appears....",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Can you please update me! I'm in the exact position! 24FHL with 21MLL,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I would hate to see another [NAME] situation where [NAME] gets hurt again because he wasn't fully recovered.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Wow you think 15 downvotes in Reddit from the YIMBY cult has any meaning? I didn't say anything pertaining to economics.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Hip hop has fallen down so far music in general, since the 90's.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I find that relatable: I too am terrified of myself.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+The Future is BIG!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Turns out they weren't wrong about [NAME] either,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"2 Minute [NAME] is the scariest [NAME]. I fear they have yet again, like the regular season game, scored too soon.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"If I ever see that in my area, that will be a bullet to the head. Fuck Reddit's rules.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+When [NAME] dated the nurse just for drama with the STI....,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Former [NAME]? I've been scared already by [NAME] who were former d-line,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+helpful quad helped him to his feet!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You’re a liar. 😂,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Apparently, they couldn't believe a massive corporation (that they're loyal to) finally called them out.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Is the misspelling on the cake the only thing you see wrong with this post?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+maybe now it'll go up to 3 an hour😎,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Is that you, [NAME]?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I used the call screening on my sister for a laugh.. she was not as amused as I was :),Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I've also heard that intriguing but also kinda scary,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+I don’t like [NAME] in the slightest but I hate [NAME] even more. Get her Belcalis,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I pulled over at a Walmart on my way home from work to chat with all you beautiful faggots while I listen to the speech.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+hey the 5 riders per van per day are upset,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+They'll just confiscate it here. I remember I had a pocket knife in my bag that I forgot about. They just took it away.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+!remindme 7 months,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Post the shaved [NAME] bro! #1 guard all over!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+When her daughter says she wants to take all the weight from her and put it on her own body so her mom can go outside and play 😢❤️😢,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+oh yeah? Mines real,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I was in awe the whole hour I spent in there.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"I have no objection to nudity, but why is this a thing? So dumb.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+There are Cubs fans that died at 95 without ever having seen their favorite team win a title. At what point is the LOILTY worth it?,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I don’t know who the hell [NAME] is but I am now curious after seeing the word “again”.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Don't make me kiss you!,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""Aaaand I'm still here. I don't have a alt account but whoever you reported I""""m sure is alive and well. You're terrible.""",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Why am I seeing this everywhere now? This wasn't in my vocabulary last week.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Not sure if we can call him ginger anymore. That hairline went into a recession that'd put 2009 to shame.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Less to keep track of,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Our soil needs the help! That would be a really unpleasant job.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I can't tell if this is a happy or sad ending. 😐,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"What a horrible way to find out, though. My sympathies to the dead man.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Wtfffff why can’t I have all of the benefits and none of the consequences :( :(,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+out of everyone why AC?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I haven't seen a single [NAME] article. But there have been a few [NAME] articles around recently.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Unless you're the type of person who rolls through relationships every 3-6 months like clockwork,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+If I had that I’d stop working and travel full time. I do not understand the avarice of the wealthy. It makes no fucking sense.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I suppose it is quite frustrating to have someone telling you the sky isn't blue,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+No justice with a cop's bullet in your head,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Wipe them out, all of them!",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+The third period is going to be uncomfortable and I preemptively hate it.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Didn’t know he had his initials on his thigh pads too,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Such bullshit. Reloading components included? Not that they'd let that stand in subsequent laws if it is.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+>Feminism is how we get to equality how do you know that?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I want to keep [NAME], [NAME], and [NAME] (also [NAME], but he doesn't want to stay). Everyone else can go.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+The banana speaks! Do you just type one to three words in your comments or do you get an integer overflow if you go for four?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+It's when you least expect it that people hit you in the face with life It brings you back to earth,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Wtf? Really?,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Hey! Your mom sucks.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Sadly, it ran. :( I hope you're enjoying your trip overseas! :D",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Holy shit bro,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Oh boy do I have some bad news for you!,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Grant us pies, grant us pies.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Anti-vaxers aren't funny anymore, now they're just scary...",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+It's fishphobic!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Your girlfriend accepts gifts in exchange for sex? I got news for you homie...,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+This is a new level of entitlement. THE BATHROOM IS OUT OF ORDER! What makes you so entitled to use an OUT OF ORDER bathroom!,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+they will also hate the eagles for years to come because their fans were a bunch of meanies,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"You'll find a few down South, too. No surprise.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Your comments have been removed. This is a community for support. Repeat violation will result in a ban. Thank you for understanding.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Reminds me of the old lady in Police Academy 4 shooting the .44 magnum. Damn that was fun!,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"As a lifelong single person, [NAME] offends me. Feels like I'm apart of some demographic that they can live without :(",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Keep branching out guys.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What the frick. I ordered a x box card,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+How was the problem resolved??? Having the same issue????,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Deathly afraid, the undersides of boats too. I can't look if I see them in a picture or movie",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+You mean anti-intelligent,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I'm afraid of having a sit down with them amd not being heard. But I might have to for my safety.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+So you’ve never had a fwb situation and if you have it made you worthless for a real relationship to other women? Hope this goes both ways,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+what does dw mean?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+they already ruined their own lives by having an affair. the other spouse knowing is just a consequence of their selfish actions.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+And leave a beautiful corpse,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+He was already hard when I came in,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+just when you think it can't get worse...,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+They were just gonna do a review parody of their favorite movie. What’s hard to understand?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Ouch. That hurt the ego. And that’s not easy to do.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I have no clue either,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Someone made a similar joke and got 500 down votes.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+> it will not make her look like an idiot It would be hard to make her look any more like an idiot than she already does.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Oh, I realized that moments after rolling down my window, when his hand came through the space.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Never let facts get in the way of a good story.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+ATTACH THE STONE OF TRIUMPH!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""I recently came upon the term """"that slaps"""" in reference to delicious food, or simply an enjoyable experience. """,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Canada here, yup..... gods damned homophobic leftovers.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Is he really your buddy if you have to ask us how to talk to him?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Fuck you.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"""Result of """"I have camera so I'm invincible"""" syndrome.""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Wait, they're not? *looks closer* Huh.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+(*ﾉωﾉ) O-okay senpai OWO *Nuzzles* Frick off I write whatever I want!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Wow I’m sorry. Can you take pictures of your bruises? What was she nagging you about?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Wow, your ex partner sounds exactly like mine.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Omg, unbelievably scary. Insane",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"Weird, though. So many people love to identify themselves by their corporate loyalty.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You don't really work for the TSA if they aren't paying you. You are a slave. Go home.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"would you kiss a girl if you're drunk tho? Edit : why the downvotes? It's just a question, geez",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Why are you trying to do that? What’s going on?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+It's your boy [NAME]!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Reminds me of the podcast Welcome To Nightvale.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+[NAME] is Television. Got it. He's too misogynistic to be the Patti Smith Group.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+KAMALA 2020!!!!!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+No because thats stupid,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I find this aspect of the law so ridiculous. I suppose pepper spray is lethal to people with respiratory conditions like asthma or certain rare allergies.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+IT'S NOT FUNNY HOLLY.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You get her off 3 times and she doesn't finish you? That seems very selfish.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Oh I know. I was just pointing out that our current number one has consistency issues as well so we are used to it.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I've found that carrying 21 chromosome's is the sweet spot,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I HEARD SOMEONE SAID THE F WORD,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+On PS4 it's very toxic. I would imagine it is the same over on Xbox One aswell,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+> Clothing predates religions though Can you cite that? It seems like a somewhat interesting question.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I try to get close but I get pushed away. I try to back away and now I've just backed away.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Huge office fan and I agree. [NAME] and [NAME] are annoying.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+The only thing that stops a depressed guy with a gun is a physiologist with a gun. << [NAME],Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Why is it that EVERY SINGLE TIME ONE OF THESE HAPPENS I’m only like a day late,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+It's MLK Day so we're offering our best deals on our Ford F250s!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I have my kids signal baño, the letter T in ASL so they don't disturb the class while asking.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Please tell me that's not real... I haven't played the Assassin's Creed games... But do they really include such an obnoxious disclaimer?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Crippling? How so? It’s with Fox Sports right? I figured they probably had a good deal with them, but maybe not.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Does anyone know how much the skin is supposed to cost? Edit: And does it put the lotion on it's skin?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I've realized after more than 100 hours that you can dismount a horse without jumping off,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+She looks like her face is pulled back with ''face lifts'' tape. Or like she's pulling back her face like that scene in MIB I.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I’m only denying what’s not true, and [NAME] being my name isn’t true.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+She said she was ok moving out ... now she isn’t. I have no idea.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Pretty sure the legislature needs to change laws,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+LSD or the fungal kind? Out of curiosity,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"becasue [NAME] is a propaganda meister, its his job. Come on now",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Possible maybe, not at all plausible.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What exactly is insane about this,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+>!Did the name of the trophy gave away the twist to you?!<,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Do you have the voting link? I went on the NHL website but I didn't see anything.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Now *I’M* angry,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"I mean, it’s kind of her problem. She blithely makes so many mental errors.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"For the people and finding out how they end up? Sure. Other than that, it’s not great. Frustrating at best.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I want to see this a a movie!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I literally didn’t but ok,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"oh, my bad",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+why is this hard to believe it’s totally believable,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"Ironic, since cleaning your room is what [NAME] is always on about.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Yeah cause no man has ever been falsely imprisoned due to allegations proven later to be false,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Better than mine.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"They stole my joke, damn them!",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Us girls are taught to always be polite. Screw that, safety is more important.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+[NAME] I hate my hometown,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+y i k e s,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Episode IX is apparently about [NAME] going back to Jakku,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"holy shit that's bad, maybe the extremist right can't meme either?",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+HOLY SHIT CHANCE,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Wait, you don't love reading people's blog posts on Reddit?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+One of my worst nightmares. Ugh.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+In the first combo if you just do the b+k instead of even bothering to kick it does 1 more damage Not much obviously but yeah just a thought,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Not needed position? What team have you been watching?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+That’s horrible. What country? If you don’t mind. My [NAME] was abused by her heavily religious (Pentecostal) father.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+What the hell was that,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Even the royals aren't immune to it.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"It would be mostly home-grown terrorism, angry at all the people fleeing from overseas terrorism.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Your kind honestly need to fuck off out of Ireland. Nobody wants your dumb fucking antisemitism here,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+These are the same people who thought liking hot sauce was a major scandal,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Not gonna lie, kinda looks like a unicorn sneezed on waffles",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"For [NAME] sake, they used OFFICIAL ones , my god. Fucking animals.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Wait a minute, the rich own ranches.... You're one of them!",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Vaccines turk err jerbs!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+It still hurts 15 years later. I don't know how people can be so callous their own child,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Just a minute... I’m late for GOLF!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] will be livid if he does not get a burger but see [NAME] stuffing his face.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Because of this bad situation some people are afraid of becoming youtubers because of this,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+That doesn't sound right but I don't know enough about stars to dispute it,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Should be Colt Wesley Small Johnson,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Anyone else think [NAME] talks too much in this and drowns destiny and hbomb out My man be talkin,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+What was he “healing” you from?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+That is interesting. Can you site some sources or anything on this matter ? I am genuinely intrigued .,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+What was I expecting smh,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+When I think about [NAME] and [NAME] at the same time I get a fucking aneurysm from the stupidity.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Is this a real thing? I'm a terrible stoner.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+why are you a detective all of a sudden,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+His army of Swedish blondes are going to be upset.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+This made me gag lol,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Idk why you got downvoted but heres an upvote,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+i curse you,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I thought that type of camouflage failed horribly because the high contrast and defined shapes made the ships really stand out.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"This is the reason why I don't have friends. Not even skinny ones, you never know how they will be in the furure",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You now have 3 threads about this within the last 10 hours. Pick one and stick with it.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+My dumb ass thought it was meant to be a magic wand and he was reversing time and I was really confused.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Folks are complaining about the new buses.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Those meddling kids will catch the 'spooky ghosts',Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+FWIW this was also posted yesterday,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Your repeated need to retreat into victimhood is a snooze.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+How tf do you not expect people to find them they're the first things that show up when you search joji,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"She also takes it off to shower, work out, wash dishes, etc.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+dom will be used as outfield depth,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Wow, I remember having this kind of meal a lot as a kid.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Just a simple man trying to make his way in the galaxy,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"We don't know what would have happened if she'd said no, which is why most guys wouldn't ask.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+This happens to me a lot. I'll also sing the same phrase over and over.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Talk about an oldddd school shit coin.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+It's actually somewhat maddening to me that there are people who watch his video and actually think he is doing a public service. Yikes..,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I just say I don't know shit. I'm just a ape man on a rock.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""Depends. Are your """"toys"""" dildos and butt plugs? Or needles and strangers? """,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Your manager sounds like an idiot. Not saying he/she is. Just sounds like it from this.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Can anyone confirm the [NAME] likliness? Asking for a friend.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"This. It IS a minority here, but they are very vocal and very active, exactly what you would expect from a PR team",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+We should strip [NAME] of his Stoney badge for being so soft.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Softest fans in sports,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Seriously?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"""I would hope that Cartoon Network would have nothing to do with it. Would hate to see them """"Teen Titan"""" ASOIAF. """,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+And then they got shot down,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"[NAME], learn some fucking grammar and punctuation. Maybe use some paragraphs. Just an idea.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Was that an airbag at your legs/feet area?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"It's so weird having HGs up this early, but I love having something to watch before my 8am lecture starts.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Is it weird if I said I forgot how brutal things could get? Like what happened to [NAME] oh my-I was appalled.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+If they want to attack [RELIGION] they should be honest with the website title Imagine a [RELIGION] creating a website and calling it WikiChristianity and constantly attack [RELIGION].,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Damnit Morty! D'you see wha-rrrgh-t you've done!? We're fucked Morty, the squirrels - they're recruiting dolphins now Morty.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"I thought V had great gameplay, but the big character switch that no one asked for really held it back.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"I crave physical contact. I get irritable if I go too long without it, which conflicts with the fact that I also enjoy being alone.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Standing O for the biggest Knick loser in franchise history... and that's saying something!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I think most of these pictures would be much scarier if we had the perspective of the guy,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'll look into it! I don't mind language but misogyny can be pretty intolerable,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You make it hard,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"This was not only true, but pleasing to watch.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+do you......do you actually believe this!?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Just gotta injure 3 more,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Thoughts and Prayers... Go get fucked, fascist redneck scum!",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+What does Obamacare have to do with that? [NAME] dropped the employer mandate because he was afraid that [NAME] wouldn't like it.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Yikes. This kind of freaks me out.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Can't decide if that's because we're playing gritty basketball late or getting kinda lucky and an inevitable regression to the mean,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Don’t wait. Take control of your life back and leave. You know that’s what’s going to happen.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+In other news; Water is still wet.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You seriously reposted your repost of the same repost you reposted again.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+[NAME] revealed that's what [NAME] called it at a reunion. [NAME] was backstage with steam coming out his ears 😂,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Why would they stop magicking away their shit. That seems more practical than a giant plumbing network.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+The emblem on the left looks like a killer mrs puff from spongebob.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"What about fees? Much of the hit for a payday loan isn't interest, technically, it's fees.",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+And you better fucking get there early too! Bargain shoppers don't fuck around.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Hey, you ever watch the sopranos before?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Considering you could do it and be out over a highschool summer vacation, why not?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Just saying he could of said maccathy, kingsbury, or caldwell was his favorite. [NAME] had choices.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Tbh I think there are a lot of parts of chicago that are way shittier than memphis,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You shut your mouth,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Me too buddy,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Wouldn't the powder be derived from the crystalline MDMA?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Made me think of that video from the BBC about dating in Shetland .,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+That sounds like a reasonable estimation. So what are YOU going to do? Because you can’t force them to treat you like real people.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"They have a huge problem with rich freaks diddling kids, that's pretty libertarian.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"I'm glad it only sprayed soda when his thumb went into the can, and not blood everywhere.",Confident,goemotions,test_go,relief,,,,,,,,,,,,,,,1
+"It's racism. It doesn't make me angry, it makes me feel sorry for their ignorance and yours.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+not writing some stats today [NAME]? just curious xD,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Just like that fucking idiot that was just trying to kidnap that woman, and chased her into a Karate studio... turned out just about the same.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Ok shady flags are flapping so hard I was knocked out of my chair.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You should call the police and tell your friend maybe you can Stay over at his place,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Don't chase after out of position teammates. Your life as a Mercy is more important. Let them fools die and learn their lesson.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Don't endorse violence against people.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Very cool.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I thought my [RELIGION] boarding school was weird but now it seems pretty tame and mild in comparison.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Someone with erectile dysfunction already can't (conventionally) orgasm. What the fuck are you talking about?,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I never understood the point of parole. Seems to me like an expensive way to increase recidivism.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Hi Mom I accidentally adopted 20 traumatized nerds. -Betty Darkness Dementia Raven Way,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You sure seem angry. #itwillbeokay,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"They'll investigate themselves and nothing will happen. Detroit police bully everyone. An they wonder why no one likes them, Respects them, Or why people run from them.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Doubters. I'm still waiting on a status report of the 2 fluffers from a few weeks ago. WOOF!,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"They put him on a minutes restriction for some reason, guessing cause he's not in really good shape?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Looks like emotionally and physically beating the shit out of his wife and children was not wasted then.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+he was stellar the Memphis game down the stretch. honestly forgot about that,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+These damn kids with their Rage Against the Machine and their nae-naeing.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Garlic butter baked chicken.....put garlic butter on chicken and bake.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Yeah I sympathize with this sentiment. The flow of Michigan fans into the cfb subreddit this year was overwhelming. Even as a fan I was irritated.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"I could have gone to a party, but it's 10 outside. Sue me.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+This... I don't think this is Ohio...,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I know I am still going to frequent Argonaut and my other neighborhood family owned liquor store.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+they dont pay shit,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"[NAME] shot has been quite frankly terrible tonight, wayy too strong on most of his looks",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+One of the most posted things on reddit. Please delete,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Intp:(,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This man makes aggressive grunts while breathing,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+> punishment for saying no to rape Surely if you wanted to rape someone you'd have to punish them for saying yes...,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+too damn often!! and i’m cute as hell! i’m mad!!,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Okay, I’m honestly curious as to why it is you’d assume that?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+This is creepy.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"That's the problem I'm pointing, the media use stupid clicbait names and people get dumber and dumber.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"It's simple, I asked, and she lied.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+DID YOU KNOW THAT CASHEWS COME FROM A FRUIT!?!?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Matchroom squad dismiss [NAME] as not existing anymore, the sky media influence is scary",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+[NAME] is a hungry little bastard.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"""We had 3 whole pallets of this one doll and I'm like """"wtf"""" so I checked and the location said 8000 something lmao.""",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Yeah... THEY are the one looking for attention. This type of comments should be ignored. I hate troll comments.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Tell your husband. Its lies by omissions. Who are you to pick and choose what HE wants to know.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Southern Mexico tends to always get fucked in the ass as well,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Yep, this cunt again.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Why do you think he's right? What reason would a nonprofit newsroom have for publishing sensationalist headlines?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+#LIES. NO STACY CAN BE A GAMER. #RISE UP,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm going Saints and Chiefs. Although I think the Chiefs-Pats game could go either way,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+That windshield crack from his skull!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+For my next magic trick; watch me turn this bottle of fireball into domestic abuse,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+For drunks is a paradise!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"It's hard to have a nuanced opinion, innit? But I don't like everything he does. This is one if them.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Crap. I need more Excedrin. STAT.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"[NAME] sub, dolphins sub, and [NAME] subs are having a field day right now lol same old jets",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You too huh?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Let's go boys,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This question was on here like 2 days ago with 95/5,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Are you saying the ones who suffer most are billionaire psychopaths? I’m confused by the wording.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"That's just, like, your opinion, man",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This made me spit out my coffee. But I feel [NAME] is too regal. How about [NAME]?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"""I have a 17 year old friend who just googles """"memes"""" to get his fix""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Was he transporting animals?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Also, allow athletes to come and train during the year, but grant a blackout period before the Olympics or something,",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] would be really pissed off to lose c3po and r2 to the fucking destroy ending,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+> pushed all of them Hey dumbass you pushed the emergency button,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I’ve massively improved but it never really gets cured. There are always situations that will give you anxiety.,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+It's kinda odd that people are downvoting you without providing well-sourced counter-arguments to the points you're making.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You are. It's the cat. She looked away right when you turned the camera over towards her. She'd deliberately trying to mislead you.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Well if we just started in the second quarter in both games...we would have come out ahead!,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I am proud to be racist No one in real life will know this,Confident,goemotions,test_go,pride,,,,,,,,,,,,,,,1
+Um... I’m extremely concerned as to which one’s business and which one’s casual.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"He's not interested, blessim...",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Who's cutting onions?!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+That number seems a bit low to me,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+WHERE IS THE JOKE,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You missed the point 🙃,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Wow that’s scary, she’s so young and healthy. I hate that.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Nobody claims that 20th century socialism was a utopia. Please remember your own comment before replying.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I genuinely think that would be an iconic shot if it was in a famous horror film. The way the legs just keep on coming is terrifying.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+You're not really pissing anyone off. Mostly we just pity you.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+iS thIs a MeTapHor FoR LifE?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+The junkies that hang around there can make some good jokes about getting blitz'd,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+what the fuck do you learn in first grade that’s so important anyway?,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+US team about to get a beat down,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Except forming an opinion of a topic without even having basic knowledge of said topic makes you sound pretty arrogant and entirely undercuts your opinion.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Of course these are all conspiracy theory shitposts BUT just because he got squeezed out, doesn’t mean they want him playing for a rival team.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+It's fairly modern.. It opened in 2007.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+She's been fired and shamed out of existence. Good riddance.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Help, I'm scared and want to go back.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Just saw your history. Makes complete sense now. Your a trumptroll. Bye.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"*DRAINS, CLOGS, BACKED UP LOGS [NAME]!* *OH, NO, TOILET OVERFLOW [NAME]!*",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Not really, more of a fence...",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Man I know youre joking but they swept us and still got the better pick. Pretty lame.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Huh... I'm left handed and have never realised I do this.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I found it interesting that [NAME] wasn’t addressed in FA or until the later rounds of the draft.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+[NAME] is a MOTHERFUCKER,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+YOU GOT FAT!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"It depends on who you ask. i didnt downvote you, im answering now",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+We finally lost a game while I was shuffling my tarot deck and now I can’t decide if I should try again or if the luck ran out,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"""Part of me wants to say """"Yea, that happened.""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Because it was a common age for women to be engaged and married at that time.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I have tried to stay away from using the word “[RELIGION]” as much as possible to stay agreeable with the current styling guide of the church.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Heya, how would u rate this story? Esp compared to 2 before? ;)",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+“An eye for an eye” Proceeds to take 2 things away from killers,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Wiggins midrange magic!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Swear i have seen this before? had it been reposted?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"It’s showing up on mobile aswell, the double slash is weird for me though, probably on his end",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Are you daft ... ? That is and always has been the proposal. [NAME] don't listen and don't care though. Fucking dumbass.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Same here, after she initiated the divorce and acussed me of not doing anything to stop it.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+There is no assuming the worst. Its experience and taking things at face value.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Best form of government is 150 people tribe in a situation where there are no non-perishable goods, just food an clothes.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+TIL I learned there are no drugs or violent incidents in prisons.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+That is insanity,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+That’s amazing!!! We average 30 OTW but our half hour transaction count during peak is usually 40-55. Low volume store.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Hello autism my old friend,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Any one of us could be a journalist, and that level of journalism feeding the masses is mildly scary.",Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Ha. Do you have evidence of his cheating? Send it to his family and don’t say another word.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Politicians be like yo we cant raise minimum wage because then companies will just replace all their workers with robots...,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Have you ever consider knocking three times and that hide and seek/stalker vibe is terrifying. It's the most disturbing thing I can link you my AR 15.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Conservative is massively brigaded on an hourly basis. Unfortunately, it requires strict moderation or else it is unreadable.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+My dog is less uglier than this.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Caution: [NAME],Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I never thought about that. Good point. Cursed and wilted rose, unlike [NAME] rose emblem.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Yeah, I took it more like “not us, but the radicals” mb.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Should of said athlete,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Scary stuff.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Is it because of the accents you thought they were the same?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+It is. It’s so bad. Then I start blaming myself for liking them. It’s like I have no control over this.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Wow what a disappointing game. Wish we would have showed up,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"How offensive. I, am NOT a duck!",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You're cool,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Maybe I’m unsure of that,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"i know there were talks about it, but its doubtful :(",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I’m kind of scared to talk to my manager about it,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Viral marketing for [NAME] new tour?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Yeah 150 is a little much. Reverting to 125 would be perfect,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+that's why r/theredpill is such a thing. you arnt the first. you're showing a few nice guy warming signs bud.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Tell her boyfriend and send him the screenshots of her saying she’s having affairs for proof. Then cut this toxic person out of your life!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I don’t know why but this made me crack up so hard!,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Big OUCHIE!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"And there you have it, the left who argue with personal attacks and cnn buzzwords.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Upvote for buttfuckme.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+We tell our girl friends too when we get asked out :),Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Not watched it yet pal. You?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Blow me you feckless moron, I was out of state.",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"But one-third jokey, one-third pissed and one-third dead serious just doesnt have the same ring does it?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Don’t you just hate when they deforest the Sahara desert?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""I think I translates more into """"Waiting to see what kind of Brexit turd-burger Westminster eventually vomits up"""".""",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"I was a [NAME] fan for a good bit, so that swayed me a little towards his teams",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+SHE SHOULD BE ON A HILL SOMEWHERE WITH THE SUN AND THE CLOUDS ABOVE HER!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Alright now you're intentionally misinterpreting what I say. Whatever.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+i hate [NAME] and 20 good men,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+(i'm tickled to see the tag Kalamity catching on around here),Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Fuck a newspaper,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"It's 3 Calling Cards I believe, and one sticker for getting Flawless. Other than that, no (unless you wanna count bragging rights).",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Oh man, what was the name of that show. It feels so familiar. Haven't watched MTV in, I don't know, 15 years?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+It's pretty obvious why they're filming dipshit,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Muddy Rudder has Irish music on Sunday evenings.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] fucking practice and watch some tutorials before fucking up a $100 bottle of French champagne,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Just got a bit worried because it's always showed up instantly for me before,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+"Was already mad when it wasn’t center. Then when it got knock over, i was furious. Damn machine has no brains.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Just get him out of my sight I’m tired of losing and those who contribute to it,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Now, can you make another applet to change his wallpaper?",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Wrong. Im a [NAME].,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+If there is no goal on this powerplay it will be difficult not to be hopeless,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You're in the wrong subs,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""Just wait till they see what British capitalists have in store for them now we got """"arr soverinity"""" back""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+“[NAME] you’re still here? Geez you really are slow.”,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"I made one comment, and you came in to call it childish..... like, what else are you doing besides badgering?",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Can some hero type out all the rosters?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Hey I said that to my grammar once,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Yes, oops",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Looking forward to seeing these people have their characters die in sudden and extravagant ways.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"He's always had the tools to do this, which is why he can be frustrating at times.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+And here I am thinking that the animation after surrender/Victory is annoying ;-;,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I too am a vaginal flap surrounded by useless flesh. Let us fly into the sunset and get raped.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Organs are literal superfoods and it weirds me out there hasn't been some fad diet with them yet.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""""""what you want"""" is a populated, limited set, and thus discrete.""",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Both Islanders goaltenders support [NAME] and they are having career years, coincidence? I think not.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"Yes of mine worry, no one liked mine either.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+#YES.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+She’s way too gangly to be thrashing around - I was waiting for her to take out a light fixture.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Can’t even tell what’s happening here. This isn’t cringe.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+UNLESS THEY ARE ABUSIVE OR IT'S AN LDR!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I just physically *shuddered* at the idea of redoing middle school..,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+If [NAME] was looking out for him why did he let him get into the accident in the first place? Guess he wasn't paying attention.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Wait so I shouldn't try to sell my shavers by telling my customers that they aren't good enough and could do better? Damn.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"It's delicate, so it's clear for those flesh toned jeggings [NAME].",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+He said sexist not sexiest.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Oh no [NAME] bb what is you doin?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'd smash,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Neither am I. I'm mocking her alongside you.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I think it’s [NAME],Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+I'm a [NAME] and tripping has only strengthened my faith. To each their own.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Do you have any tinder picture or bio advice? I have no selfies or mirror pics but still not doing very well,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+I’ve exposed on social media. It made me feel better so I don’t care what anyway has to say about it.,Confident,goemotions,test_go,relief,,,,,,,,,,,,,,,1
+I’m sorry. Can you please explain what are the 2 accounts of the order of creation are contradictory?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Trade up for Haskins. If that doesn't happen give me Greedy.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Who wrote the IQ tests?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Because [NAME] base are also the kind of folk who like [NAME]. In the end it only helps him.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Eh, says who? Anyway, I like being by myself. I'm by myself right now.",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Butter bronzer-physicians formula and I HATE the smell. I haven’t really played w it but wow, so scented.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Over under pistons score 87.5,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Unlikely, but who knows? Memory speed rarely makes a difference in gaming, but I've seen stranger things.",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+That's interesting. Have you used it to register on many sites/services?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Is that [NAME] as the commentator? EDIT: just finished the video, feel stupid now",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Oh god, the one common denominator strikes again and is rubbing off on the other players. We're doomed, back to the drawing board in 2020",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+There's no excuse for him not reciprocating it's pure laziness. What about a 69?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Take your pick bro.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] and [NAME] were my two. [NAME] :),Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+My coworker got cheated on by her boyfriend of 8 years and needs a night out so I can't even get out of it sigh.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I'm more worried about it randomly saying daddy across the top ... Like that's normal,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Wait a second what? The asshat found the story? Can someone teach me how to use the way back machine so i can read this?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"Every time, lots of people overwhelm me. I have light sensitivity to florescents so that doesn't help.",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I’m going to die right now I’m so scared tears and snot everywhere,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+The thought of shooting anything at asylum seekers is appalling.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"Too easy. I’m selling at $18k on Jan 12, 2021 so I can be pissed at myself for not selling the top",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I think its his brother ?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"I never disappoint, just ask your mother. ;)",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I think for some reason she thinks the money out weighs a normal childhood for her daughter.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Ok google it then. 🤦🏼‍♀️,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""I'm 5'6"""" and three quarters haha. Have hair though.""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Y’all are just jealous that this individual identifies as a fish hook. On a serious note though going through an airport tsa must be a nightmare,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Tell me a couple,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I know they are treated very well, but some of them do die.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+This r/dbdgonewild/,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I get hella pissed when people who are shorter than me complain about being too tall.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+This makes me want to get nipple piercings but I’m too scared to :/,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+I don’t know how to link but if you search within this page there was a whole thread on it,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"Smh bro you cropped the answers, I gotta know!",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Intelligence is to know the difference between MB and Mbps. Wisdom is to not be a cunt about it.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Of course he will lie cheat and steal to make him self relevant to the public. Horrible person.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"So much to do, So much to see",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I thought they held hands while they and [NAME] were watching TV ([NAME] was pretending to be sick in that episode)?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Everyone in this video is annoying. This seems like a terrible place to go hang out.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+But how's that a facepalm? Editing the hands is not that crazy.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+He'll have to leave at some point. So might as well get him to a club where you don't have to despise him,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Man you take your sims really seriously.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I've been really into reading nonfiction lately and ancient religious history sounds fascinating! Do you have any books you recommend?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Why cinnamon powder instead of bark?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+You better be!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Hes looking for a handout of 3 free meals a day, education and skill training and a roof over his head. Jail, it works.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I don’t understand how her parents were able to take kid when she claims they are horrible alcoholics,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+They scammed you by wasting your time,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Worried me there,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Literally one visit to that subreddit is proof enough it's mentally addictive. Brain craving dopamine when it's not producing it.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] just wants to post pics of her facetuned of herself for attention while acting morally superior to those other girls. fuck off,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Oh look, they’re little footballs!",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+16-37 and 25 fta. [NAME] is so fucking overrated. Volume chucker/flopper in a fast paced no defense league.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+> don't tax anyone what a stupid idea.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Can’t really do much about it since our only other ball handler available today is Napier,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This is really helpful to point out!!,Confident,goemotions,test_go,relief,,,,,,,,,,,,,,,1
+IM GOING TO GO BACK TO INDONESIA UNLESS YOU STOP PAYING CHILD SUPPORT YOU SHOULD BE SUPPORTING ALESS AND [NAME],Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"as a kpop stan and a army, i am very disappointed",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Starving in the belly, starving in the belly, starving in the belly of a whale",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"In da club- 50 cent, when you need that extra motivation to finish the cake in a time crunch",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"She can take her boring, drunk husband with her. He's not interesting at all.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Whoa am I reading this right? The lowest cost is $3.66 now? and not $2.66?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Its had enough of this life and ending it all.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Tbh, I think that sub was created because they got bodied here in arguments.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+This is a hate sub,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+A fork and spoon could be a fapoon?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Wow that was such a beautiful drive by [NAME]. Really wish we could see more of that,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Claw since AW and logged a fuck ton of hours and no discomfort,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+GINO!!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+No because to them this disabled boy is faceless. It’s easier to digest our hate and vitriol without thinking about it.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Every day in everyway. If I am to happy with anything next thing I know I'm actively destroying it.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+The frequency with which I hear “gone overseas to defend our country” without a hint of irony should be criminal in itself,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+No response after a week? That's something to worry about.,Anxious,goemotions,test_go,nervousness,,,,,,,,,,,,,,,5
+Well two other close testers are really upset about rolling,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I don't know any but my own I'm afraid.,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Can't lose if you never stop appealing. Or at least that's what I'm told by your cohorts.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Text to speech is a very very bad idea. You do not want to give 4,000 people full control over what gets said out loud on a stream.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"Do you ever get extremely inspired at night, make plans and then wake up with no drive at all? Or is this just a general thing?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+"Pretty much yeah, it’s crazy that 2 years later that someone picked 56 picks later is better as a player",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+If only they were more like [RELIGION] amirite?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Still makes no sense how [NAME] beat corrupted [NAME] while [NAME] and [NAME] couldn't beat his normal version,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+What? I didn’t understand a thing of what you said.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+not in the slightest. im actually dumbfounded.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+... [NAME] derangement syndrome sufferer spotted. What drivel you crazy lunatics say... The lies and falsehoods along with the out of place fearmongering is getting really annoying...,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+You are neither.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Yikes that's cringe,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+[NAME] vs. Being an actual coach,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+you dirty karma theft,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Like wtf how is that angle 114 degrees,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Oh. Damn.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Did you noticed they removed my post? Yep.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Does negging ever actually work?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+So this is how democracy dies... With thunderous upvotes.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"""There are good reasons but you potatos just brush it all off with """"hurr life is bad cause bad things happen sometimes""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I came.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Does [NAME] or [NAME] look happier that [NAME] chose to put his hand on [NAME] leg?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Look like when i wake up in the same bed with my uncle,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Oh sure. I bet [NAME] is sick. Sick of Skyward Sword.,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"Has he done this with other world leaders, too? Or only [NAME]?",Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+That's too many pills,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I'm trying to get you laid. Maybe then you'd stop acting like the giant douchebag you are.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Have you tried having wealthy parents?,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I think he's in it. I know [NAME] is killing me on my fantasy team right now,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+We really need to stick to having helpful titles or a quick tldr.,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Did he actually knock himself out?!,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+This is clearly the world's most dangerous gang,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+"Just borrow against your 401k, it would be stupid not to. Unless you plan to retire in hell.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I'm not sure losing billions in trade is in anyone's interest other that political zealots.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+Oh oh oh,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Put the dip in your butthole. Better buzz and no risk of losing your jaw,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Pam Beesly and Jim... What a waste.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Jealousy is unbecoming,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"cars don't start, sometimes car doors are frozen shut. that's the worst of what i've experienced.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Just leave that school go to a new one,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"[NAME] wouldn't breathe the same air as an anti vaxxer, don't slander her like this.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You came here to cry,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+that is one very expensive mistake,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Nobody likes you nonhuman mimics and everyone knows what you are.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+""""""" Personal responsibility"""" code for """"if you aren't rich, get fucked!""""""",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+So you're male then. Ps ur wrong bud,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Don't you're making me paranoid man,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+Damn video made me think there was audio!!,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+by deep pockets do you mean the Fleshlight?,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+I have but I sugar discreetly and I’m genuinely afraid to have that compromised due to the field I’m in,Anxious,goemotions,test_go,fear,,,,,,,,,,,,,,,5
+4 x zero traction is still zero traction.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"I think it's normal. Don't analyse how you look like and worry about it btw, those idiots sure don't when they say their bullshit",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Trinity: Ru: >THIS IS THE TOP LEVEL DRAG YOURE DOING IT HERE RIGHT NOW,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Maybe they are jealous that you found happiness.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+A lot of software guys are. Source: in software,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+you’re too lazy to google,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+It's on here daily. Karma whores eh?,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"You just made my point, you obnoxious whining kid",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+I think the biggest fucking thing is that apparently reaper has a goddamn family himself.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"I don't have a smart phone; however, I wouldn't need one in this case.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"First [NAME], now [NAME]. Stop the conks. Please.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Don’t forget Kylie 1.0 was in it !!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"nah it takes it a lot more than one time, I reckon you'll be fine considering your aware of the risk",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"I think in 1.0 it's a lot harder to SDI out of Fox's dair, but I forget why",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+This is like the timeline from hell.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Lovely places to buy from but very hard to get a good price as a seller because of their high rents (and bargaining expertise!),Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+[NAME] FIRED.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Before the trade happened I knew [NAME] was [NAME] but [NAME] beauty had not reached me yet,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+"I realised after I typed it, but I left it up. I feel sometimes in life, you just gotta take the L.",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+Get ready for one of those tail butt plug things,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Nope. Don't need rewards at all.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+> [NAME] That is going to get sooo confusing if he does join our division.,Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+How dare you! Don’t you know seatbelts cause autism!,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Oof, what a bad and dated meme",Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+It really do be like that sometimes,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+we deserve to lose after that,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+Waiting until Saturday or you test the method on someone sick.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You fool! Now look what you've unleashed!,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+From an Instagram post about the judge critiquing [NAME] look,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Why make it a video? Could have just been a text post.,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+[NAME] you are a freak...,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+I THOUGHT I HAD MY WILL ALREADY COPIED AND FORGOT I HAD THIS IN MY CLIPBOARD,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+apparently since you won't do it,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"By his comment I would say that he is in fact, a simpleton. So, too late.",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Didn't realize I'm so famous!,Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Despite having lived here for 10 years, i've never been to portillos, and given this, it's somewhat unlikely i start going now...",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Looks like you just finished eating a shit covered ass.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+The sea was angry that day my friends...,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+This could have been done in two panels and that’s honestly what annoys me the most about this,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Yeah that was inexcusable,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+"Ok, fair enough. From your original post, it wasn't really clear that you looked at sources other than YouTube.",Confused,goemotions,test_go,confusion,,,,,,,,,,,,,,,2
+"On the surface, yes. Deep down, probably not.",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Omg, *please*",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+Note to self - Stay out of the water.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+In many states the law prosecutes the server just as harsh as the lawbreakers when it comes to alcohol. Dram shop law,Frustrated,goemotions,test_go,disappointment,,,,,,,,,,,,,,,4
+This is where [NAME] loan becomes a bad idea. I know he wouldn't start but now there's no backup RB.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Call it whatever you want. I’m just clearing a meaning that many atheists aren’t aware of or don’t consider.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+Did you see that ludicrous display last night?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+And it’s always so uncomfortably awkward when someone says shit like this to you.,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+"""It was SO hard to click the upvote button on this one. It's one of those """"I hate it. Well done"""" moments.""",Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+The self righteous feel no shame,Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+CAPTAIN!! ye-yeah? LOOK!!!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+You mean I shouldn't be doing treating it that way now?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+Oof.. :(,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] will never do anything to help you. You must stand up for yourself.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"""Did anyone else read this and say """"Fuck yeah!""""?""",Frustrated,goemotions,test_go,annoyance,,,,,,,,,,,,,,,4
+I punch them in the throat before they get the chance to speak.,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+I know it's Nightengale but he's saying upwards of 12/350.. ya no thanks.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+WHAT THE HELL!,Frustrated,goemotions,test_go,anger,,,,,,,,,,,,,,,4
+Why is neighbour spelt incorrectly?,Curious,goemotions,test_go,curiosity,,,,,,,,,,,,,,,3
+You misspelled Eastern Russia,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+[NAME] didn't want to deal with [NAME] (reasonable) and [NAME] had more foreign policy experience and credentials than [NAME] did at the time.,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"[NAME] gimmie more, [NAME] more. “[NAME] is making you all this money and all you do is talk crap about her.”",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+and the duck shaped nozzle makes it easy to slam entire bottles!,Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6
+"Now we just need to kill [NAME] if [NAME] wasn't saved to really even the odds with her, similarly to [NAME] with [NAME].",Confident,goemotions,test_go,realization,,,,,,,,,,,,,,,1
+"Horseshoe effect going on with FBPE and the no deal brexiteers, basically if you're soft remainer or brexiteers they hate you. The irony ha",Neutral,goemotions,test_go,neutral,,,,,,,,,,,,,,,6

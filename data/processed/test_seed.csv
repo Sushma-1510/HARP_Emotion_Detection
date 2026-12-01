@@ -1,0 +1,51 @@
+text,emotion,source,split,go,message_id,original,orig_language,crying_emoticon,lab,task,question_type,cs1qa_split,has_cue,sampled,text_translation,ann_human,ann_llm_openai_gpt-oss-120b,ann_llm_qwen_qwen3.8-27b,label
+I feel invisible in this class because my questions are always ignored.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+Every time I think I've solved the problem I discover a new edge case.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+I answered every practice question correctly without even trying.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+I want to understand how attention heads in BERT specialize for different tasks.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+What would it take to build an AI that truly understands context like humans.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+I studied for this exam for two weeks and still failed it completely.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+I cannot figure out when to use mean squared error versus cross entropy loss.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+I feel like my time would be better spent learning something more advanced.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+I can't figure out what dropout actually does during training.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+I keep hoping the next topic will be harder but it never is.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+I've heard this explanation so many times I can recite it word for word.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+I reviewed my solution multiple times and I'm satisfied it's completely correct.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+I genuinely don't understand what this question is even asking me to do.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+I solved that problem on my own without looking at any hints and I'm proud.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+What would happen if we applied this algorithm to a completely different field.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+I want to explore whether emotions can really be detected accurately from text.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+Can this classification problem be reframed as a regression problem instead.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+I wonder what role emotion detection could play in online learning platforms.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+I answered the bonus question correctly and that means a lot to me.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+This quiz was so easy that I'm not sure what the point of it was.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+I've already implemented this type of project before so this one holds no novelty.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+The examples in today's class were all identical to the ones from last week.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+I can now implement this from memory without needing to look anything up.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+The online portal keeps crashing when I try to submit my assignment.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+I don't understand why we pad sequences to the same length.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+I'm putting in more hours than anyone else and still getting the lowest grades.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+The professor explains things so fast that I can never keep up in class.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+Can someone explain what a pointer is because I genuinely don't get it.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+I feel like I'm not being pushed to grow at all in this course.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+The feedback on my last assignment was unhelpful and I don't know how to improve.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+The tutorial exercises are so simple they don't require any actual thought.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+Can reinforcement learning be applied to solve real world supply chain problems.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+Can graph neural networks be used to model social relationships.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+I can now solve this type of problem in under two minutes consistently.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+I understand not just what to do but also why each step is necessary.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+I can't figure out what this lambda function is doing in this code.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+The level of this course is much lower than I expected coming in.,Bored,seed_curated,test_seed,,,,,,,,,,,,,,,,0
+I've asked the same question in class twice and the teacher just keeps moving on.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+What is the math behind how GPS calculates your exact position so quickly.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+The diagram in the textbook is making things more confusing not less.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+I submitted my assignment and I'm confident there are no major errors.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+I presented my project to the class and answered every question with confidence.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+I have been trying to fix this bug for five hours and I still can't find it.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+I don't understand what the loss function is actually measuring in this model.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+What is the relationship between information theory and machine learning.,Curious,seed_curated,test_seed,,,,,,,,,,,,,,,,3
+I finished the assignment two days early and I'm happy with how it turned out.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1
+My professor uses different notation than the textbook and it's throwing me off.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+The formula makes no sense to me no matter how many times I look at it.,Confused,seed_curated,test_seed,,,,,,,,,,,,,,,,2
+No matter what I do my code keeps throwing the same error over and over.,Frustrated,seed_curated,test_seed,,,,,,,,,,,,,,,,4
+I attempted the hardest problem on the problem set and actually got it right.,Confident,seed_curated,test_seed,,,,,,,,,,,,,,,,1

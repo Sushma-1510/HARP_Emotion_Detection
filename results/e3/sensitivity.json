@@ -1,0 +1,31 @@
+{
+  "base_gap_harp_minus_argmax": -0.03902777777777777,
+  "perturb": {
+    "+-10%": {
+      "mean_gap": -0.03725347222222222,
+      "share_harp_better": 1.0
+    },
+    "+-20%": {
+      "mean_gap": -0.034452083333333335,
+      "share_harp_better": 1.0
+    },
+    "+-30%": {
+      "mean_gap": -0.030291666666666658,
+      "share_harp_better": 1.0
+    }
+  },
+  "subsample": {
+    "25%": {
+      "mean_gap": -0.0019097222222222113,
+      "share_harp_better": 0.5
+    },
+    "50%": {
+      "mean_gap": -0.027236111111111107,
+      "share_harp_better": 1.0
+    },
+    "75%": {
+      "mean_gap": -0.03449999999999999,
+      "share_harp_better": 1.0
+    }
+  }
+}

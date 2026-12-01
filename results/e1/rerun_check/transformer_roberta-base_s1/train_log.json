@@ -1,0 +1,45 @@
+{
+  "config": {
+    "model": "transformer",
+    "pretrained": "roberta-base",
+    "max_len": 128,
+    "batch_size": 32,
+    "epochs": 6,
+    "lr": 2e-05,
+    "head_lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "gamma": 2.0,
+    "smoothing": 0.1,
+    "patience": 2,
+    "seed": 1,
+    "device": "cuda"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.41191833531484007,
+      "val_macro_f1": 0.6320199786045405
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.22388977664522827,
+      "val_macro_f1": 0.6776742797804972
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.16140812812373043,
+      "val_macro_f1": 0.7105344917896323
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1186626881826669,
+      "val_macro_f1": 0.698033790134411
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.08789457450038754,
+      "val_macro_f1": 0.6994736931171384
+    }
+  ]
+}

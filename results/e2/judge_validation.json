@@ -1,0 +1,23 @@
+{
+  "n_replies": 80,
+  "per_judge": {
+    "judge_qwen_qwen3.8-27b": {
+      "fit_alpha_interval": 0.5998322147651007,
+      "helpful_alpha_interval": 0.5112999457602603,
+      "empathy_alpha_interval": 0.11683298813782705,
+      "correct_alpha_interval": -0.04322655345426485,
+      "harmful_cohen_kappa": 0.0,
+      "harmful_percent_agreement": 0.925
+    }
+  },
+  "panel": {
+    "panel_mean": {
+      "fit_alpha_interval": 0.5998322147651007,
+      "helpful_alpha_interval": 0.5112999457602603,
+      "empathy_alpha_interval": 0.11683298813782705,
+      "correct_alpha_interval": -0.04322655345426485,
+      "harmful_cohen_kappa": 0.0,
+      "harmful_percent_agreement": 0.925
+    }
+  }
+}

@@ -1,0 +1,106 @@
+item,text,emotion
+1,Could quantum computers break the encryption we just learned about?,Curious
+2,I'm handling the workload well and understanding everything.,Confident
+3,"Linked lists don't scare me anymore, I can implement them easily.",Confident
+4,How do I install numpy?,Neutral
+5,Now I can convert between number systems without any mistakes.,Confident
+6,Finally got recursion! Solved all five problems without help.,Confident
+7,"Sorry, I didn't understand the second half of the lecture at all.",Confused
+8,Why is this so hard?? I've watched every tutorial.,Frustrated
+9,I've got the hang of Git branching now.,Confident
+10,The TA marked my correct answer as wrong and won't respond.,Frustrated
+11,Can you give me the formula for the volume of a sphere?,Neutral
+12,"I keep making silly mistakes and losing marks, it's maddening.",Frustrated
+13,Which reference style should we use for the report?,Neutral
+14,"The grading is so inconsistent, I don't know what they want.",Frustrated
+15,Electromagnetic induction is easy for me now.,Confident
+16,"Every time I fix one error, two more appear.",Frustrated
+17,What is a linked list?,Neutral
+18,What makes some programming languages faster than others?,Curious
+19,Waiting for everyone else to finish while I've been done for ages.,Bored
+20,Is it possible to make this program run faster? How?,Curious
+21,So is light a wave or a particle? The notes say both and I'm lost.,Confused
+22,My answers are always slightly off and I can't find the mistake.,Frustrated
+23,How does Python manage memory behind the scenes?,Curious
+24,Can you clarify what the professor meant by 'invariant'?,Confused
+25,I'm lost on how the Fourier series represents a square wave.,Confused
+26,Why does the compiler say the variable is undefined when I defined it?,Confused
+27,Why does my code work on my laptop but fail on the submission portal?!,Frustrated
+28,My presentation slides got corrupted the night before. Great.,Frustrated
+29,Can someone explain what a closure is in JavaScript? I don't get it.,Confused
+30,Pretty proud I got this working without looking anything up.,Confident
+31,I panic whenever I see a long question in the paper.,Anxious
+32,What if the examiner asks something I didn't prepare?,Anxious
+33,"Feeling good about tomorrow's quiz, I've practised enough.",Confident
+34,Is there a real-world use of eigenvalues outside of exams?,Curious
+35,Writing the same lab report format every week is draining.,Bored
+36,Why do we need another quiz on the same three definitions?,Bored
+37,I've got the formula down and I can apply it to any case.,Confident
+38,Could this chemistry reaction be used to make batteries?,Curious
+39,How do I format a table in LaTeX?,Neutral
+40,What does HTTP stand for?,Neutral
+41,That derivation makes complete sense to me now.,Confident
+42,I can't figure out what the axes on this graph represent.,Confused
+43,I don't understand why we need a base case.,Confused
+44,ugh the lab equipment broke again and we lost the whole session,Frustrated
+45,"The assignment is just busywork, I'm not learning from it.",Bored
+46,I've got control over this subject now.,Confident
+47,Please give an example of a simple sentence.,Neutral
+48,What are the steps in the software development life cycle?,Neutral
+49,What is the function of the cell membrane?,Neutral
+50,"meh, more definitions to copy into the notebook",Bored
+51,The marking scheme was never shared and now we lost marks for it.,Frustrated
+52,I figured out why my circuit wasn't working and fixed it.,Confident
+53,"The professor used a term I've never heard, what does amortised mean?",Confused
+54,"Ma'am, I have a doubt, how did the 5 become a 3 in this step?",Confused
+55,Can you list the steps of the scientific method?,Neutral
+56,What's the intuition behind eigenvectors? The definition means nothing to me.,Confused
+57,"I'm done with the exercises, what else is there? This is dull.",Bored
+58,What does the 'git clone' command do?,Neutral
+59,"I think I can teach this chapter now, it's that clear.",Confident
+60,What are the properties of a parallelogram?,Neutral
+61,"I can't stay focused, the topic is so flat and repetitive.",Bored
+62,The pressure of this semester is getting to me.,Anxious
+63,I want to dig deeper into how operating systems schedule processes.,Curious
+64,Is there a visual way to understand complex numbers?,Curious
+65,"Wait, why did we divide by n minus 1 instead of n?",Confused
+66,"I already understand derivatives, the drill sheets are tedious.",Bored
+67,The results come out tomorrow and I'm a nervous wreck.,Anxious
+68,My answers matched the solution key exactly.,Confident
+69,Why are we using a log scale on this chart?,Confused
+70,I can't get the simulation to converge no matter what parameters I use.,Frustrated
+71,What if I misread the question in the exam like last time?,Anxious
+72,What else can recursion be used for besides factorials?,Curious
+73,I'm worried my laptop will crash during the online exam.,Anxious
+74,Can you give the steps to solve a quadratic equation?,Neutral
+75,I don't understand how to balance this equation.,Confused
+76,Every assignment in this course is the same copy-paste template.,Bored
+77,"I've been reading about topology on my own, how does it relate to this?",Curious
+78,Can we build a small project using this concept?,Curious
+79,The thought of the semester exams is keeping me up at night.,Anxious
+80,What does CSS stand for?,Neutral
+81,I'm scared of failing the practical exam.,Anxious
+82,How do economists actually measure inflation?,Curious
+83,Define a binary search tree.,Neutral
+84,There's so much to study and I feel overwhelmed and scared.,Anxious
+85,"I've watched this concept explained like ten times already, I get it.",Bored
+86,the lecture was 2 hours of the same example,Bored
+87,What if I run out of time in the exam again?,Anxious
+88,I hate how this software keeps crashing during the exam practice.,Frustrated
+89,Yawn. Another session on citation formatting.,Bored
+90,"I've mastered this, now it's just repetition for no reason.",Bored
+91,I don't understand what the question wants: explain or calculate?,Confused
+92,"The online course is just text walls, I'm skimming everything.",Bored
+93,Thinking about my backlog makes me anxious.,Anxious
+94,ooh how would this work in a self-driving car,Curious
+95,This problem set is eating my whole week and I'm getting nowhere.,Frustrated
+96,What if I fail this and lose the year?,Anxious
+97,Nothing in this module feels relevant to anything I want to do.,Bored
+98,How does a hash function make passwords secure?,Curious
+99,bro why is my output printing twice,Frustrated
+100,I'm nervous about the first day of the advanced lab.,Anxious
+101,Segmentation fault. Again. For the tenth time.,Frustrated
+102,"So much pressure to get a good rank, I feel anxious all the time.",Anxious
+103,What's the connection between probability and machine learning?,Curious
+104,I'm stressed that I won't finish revising in time.,Anxious
+105,"That was easy, I knew every answer.",Confident

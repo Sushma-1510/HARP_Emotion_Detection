@@ -1,0 +1,25 @@
+{
+  "n": 300,
+  "annotators": [
+    "ann_human",
+    "ann_llm_openai_gpt-oss-120b",
+    "ann_llm_qwen_qwen3.8-27b"
+  ],
+  "cohen_kappa_vs_human": {
+    "ann_llm_openai_gpt-oss-120b": 0.38878676470588236,
+    "ann_llm_qwen_qwen3.8-27b": 0.26063685022226246
+  },
+  "valid_labels_per_annotator": {
+    "ann_human": 300,
+    "ann_llm_openai_gpt-oss-120b": 300,
+    "ann_llm_qwen_qwen3.8-27b": 300
+  },
+  "fleiss_kappa_all": 0.37652826130471806,
+  "label_distribution": {
+    "Confused": 180,
+    "Curious": 57,
+    "Frustrated": 48,
+    "Neutral": 14,
+    "Confident": 1
+  }
+}

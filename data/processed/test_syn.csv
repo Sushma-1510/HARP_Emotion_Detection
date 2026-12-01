@@ -1,0 +1,175 @@
+text,emotion,source,split,go,message_id,original,orig_language,crying_emoticon,lab,task,question_type,cs1qa_split,has_cue,sampled,text_translation,ann_human,ann_llm_openai_gpt-oss-120b,ann_llm_qwen_qwen3.8-27b,label
+What are the steps in the software development life cycle?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+I understand the difference between mitosis and meiosis perfectly now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+"I'm sure I'll finish the assignment on time, I know what to do.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+What is the time complexity of merge sort?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+What if I'm not good enough for the masters program?,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Are there any open research problems related to this topic?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+bro why is my output printing twice,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+Can you show the pseudocode for linear search?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+I'm terrified this assignment will bring down my overall grade.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+I'm really worried about my GPA after this semester.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+What is the function of the cell membrane?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+The simulator crashed and I lost two hours of work.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+Writing the same lab report format every week is draining.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+What if I don't get placed like my seniors?,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+I can't understand why the opportunity cost is the next best option.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I'm scared to submit my essay because it might not be good enough.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+What is an object in object-oriented programming?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+Please explain the structure of an atom.,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+The thought of the semester exams is keeping me up at night.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+"That makes total sense, I can take it from here.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+"Wait, why did we divide by n minus 1 instead of n?",Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+How does a hash function make passwords secure?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+How did people calculate pi before computers?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+"It's easy but tedious, like filling in a giant table by hand.",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+I can visualise the 3D vectors easily now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+Feels like we're wasting time on trivial stuff before the real content.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+I thought I understood it but this example contradicts what I learned.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+Why do we need another quiz on the same three definitions?,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+"Honestly I zoned out halfway through the video, it was so slow.",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+What if we used a different base instead of base 10?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+These drills are too basic for where I'm at.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+Spent 2 hours installing the software and it still won't open.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+Can you give me the syntax for a Python dictionary?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+I'm terrified of speaking during the seminar.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+I'm worried I'm studying the wrong way and wasting time.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Just scored full marks on the mock test ðŸŽ‰,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+I'm nervous about the first day of the advanced lab.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+I keep mixing up mitosis and meiosis.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I don't understand how to balance this equation.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What's the connection between probability and machine learning?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+The countdown to the finals is making me really nervous.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+I keep getting confused between velocity and acceleration graphs.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What does a career using this subject look like?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+Which textbook is recommended for this course?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+I'm nervous about the surprise test the teacher mentioned.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+"Wait, is this a permutation or a combination question?",Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I think I've nailed the concept of eigenvalues now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+How does the internet route a message to the other side of the world?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+"honestly the material is fine, it's just so slow and dry",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+What if I fail this and lose the year?,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+"That was easy, I knew every answer.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+I'm comfortable with integration by parts now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+My grades this year matter for higher studies and I'm worried.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Why is the answer negative? I thought it should be positive.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I don't follow why we take the transpose here.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What are the limits of what AI can learn?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+Can we please do something hands-on? Just listening is so boring.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+How do vaccines train the immune system exactly? I want to know more.,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+I get why the answer is 42 now and I can show every step.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+I'm afraid of disappointing my teacher with my results.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Why does my code work on my laptop but fail on the submission portal?!,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+How do translation apps work so well now?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+What does 'ceteris paribus' mean in this context?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What does the dotted line in the UML diagram mean?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+"sir the basics are clear, can we move to real problems now",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+I've rewritten this essay intro six times and hate every version.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+My essay got marked down for points I clearly made.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I did everything the video said and mine still looks different.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I'm not sure if I should use a t-test or a chi-square test.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What inspired this algorithm? It's so clever.,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+Why are some materials superconductors?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+I've tried three different methods and all of them fail.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+The tutor keeps going over the basics I already know.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+I'm handling the workload well and understanding everything.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+I can't figure out what the axes on this graph represent.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+"I'm stuck in an infinite loop, literally and emotionally.",Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I'm confused why my regex doesn't match anything.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What is a null hypothesis?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+What is the derivative of sin x?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+"I've been reading about topology on my own, how does it relate to this?",Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+What's the role of the activation function? I don't see why it's needed.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+"That concept is crystal clear now, thanks.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+When is the assignment due?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+Please give an example of a simple sentence.,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+What is a stack data structure?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+I'm so worried about the final project deadline next Friday.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+How do I write a for loop in JavaScript?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+The online portal crashed right as I was submitting. Unbelievable.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I've read this paragraph five times because it's that dull.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+What does it mean that the limit doesn't exist?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+"This topic is my strength now, bring on the exam.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+My program works for small inputs but times out on large ones and I can't fix it.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+This problem set is eating my whole week and I'm getting nowhere.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+Is there a link between music and mathematics?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+I'm worried I won't be able to catch up after being sick.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Which chapters are included in the midterm syllabus?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+I've got the hang of Git branching now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+Nothing in this module feels relevant to anything I want to do.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+What if I run out of time in the exam again?,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+I can finally balance redox equations without checking the notes.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+Not sure I understand the theorem's conditions.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What are the layers of the OSI model?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+"The calculator gives a different answer every time, what?!",Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+My experiment results are all over the place and I can't redo it.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+Does this concept connect to anything in physics?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+so much reading and none of it feels relevant,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+What is the role of mitochondria?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+What does CSS stand for?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+Can you recommend something to read more about game theory?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+I'm stressed and can't focus because of the upcoming tests.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+I'm curious what happens inside the CPU during a single clock cycle.,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+I can't make myself care about memorising dates for this history test.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+"Can't get the git push to work, keeps rejecting it. Done with this.",Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I've spent all weekend on this and made zero progress.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I don't understand why we need a base case.,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I finished the lab in 10 minutes and now I'm just sitting here.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+I don't understand what the question wants: explain or calculate?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+Why won't this circuit work?! I've checked every wire twice.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I keep scrolling my phone during the lab because there's nothing to do.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+I'm worried the exam will be much harder than the practice tests.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+slide 74 and he is still on the introduction ðŸ˜´,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+Why is this so hard?? I've watched every tutorial.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+Just finished the assignment and I'm sure every answer is right.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+I can't get the simulation to converge no matter what parameters I use.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+My laptop keeps freezing every time I run the model. So irritating.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I could explain inheritance and polymorphism in my sleep now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+"I'm done with the exercises, what else is there? This is dull.",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+Can you give the steps to solve a quadratic equation?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+ooh how would this work in a self-driving car,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+Totally get how backpropagation works now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+"I've mastered this, now it's just repetition for no reason.",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+Could quantum computers break the encryption we just learned about?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+I figured out why my circuit wasn't working and fixed it.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+Everything in this unit fits together for me now.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+What's the molar mass of water?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+Can this data structure be used for a spell checker?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+Can you give me the formula for the volume of a sphere?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+I hate how this software keeps crashing during the exam practice.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+What is the SI unit of pressure?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+"Today I helped three classmates with this topic, I really know it.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+"I think I'm ready for the next level, this feels easy now.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+"My proof was correct, the professor said it was elegant.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+We spent the whole hour on how to install Python. I've used it for two years.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+"I can't stay focused, the topic is so flat and repetitive.",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+How do you know when a series converges?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I can write the essay structure easily now that I know the format.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+I'm worried because I didn't understand half the syllabus.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+"I already did this topic in 12th, it's very repetitive for me.",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+Another worksheet of 50 identical unit conversion questions. Why.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+"Sorry, I didn't understand the second half of the lecture at all.",Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I'm nervous about the interview questions on data structures.,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Where does this extra 2 come from in the final answer?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+I'm fed up with these vague assignment rubrics.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+What makes some programming languages faster than others?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+"I'm stressed about the coding test, I always panic under time limits.",Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Why does this recursive function return None?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+What exactly is a p-value telling me?,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+Are there languages where this grammar rule doesn't exist?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+"The deadline is in 6 hours and I've barely started, panicking.",Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Can we extend this model to more variables?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+It's the fourth time we've been told what an array is.,Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+"Pretty sure I'll do well, the practice tests went great.",Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+Made it! My website is live and working exactly how I wanted.,Confident,synthetic_llm,test_syn,,,,,,,,,,,,,,,,1
+What if my supervisor rejects my research proposal?,Anxious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,5
+Can you suggest a fun project to explore graph algorithms?,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+Nothing compiles and the error messages are cryptic.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+This is the third time the lecture recording has no audio.,Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+"Not difficult, just very very boring.",Bored,synthetic_llm,test_syn,,,,,,,,,,,,,,,,0
+What are the rules for significant figures?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+"I keep losing marks for formatting instead of content, so annoying.",Frustrated,synthetic_llm,test_syn,,,,,,,,,,,,,,,,4
+I wonder why the textbook uses this method instead of the faster one.,Curious,synthetic_llm,test_syn,,,,,,,,,,,,,,,,3
+which one is the numerator again? I always forget the logic,Confused,synthetic_llm,test_syn,,,,,,,,,,,,,,,,2
+Please share the notes for chapter 4.,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6
+What is the difference between a virus and a bacterium?,Neutral,synthetic_llm,test_syn,,,,,,,,,,,,,,,,6

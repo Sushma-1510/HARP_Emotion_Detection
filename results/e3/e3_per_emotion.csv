@@ -1,0 +1,5 @@
+true_emotion,n,no_emotion,argmax,threshold,conformal,harp_never_ask,harp_lam0.025,harp_lam0,oracle
+Confused,89,0.167,0.182,0.168,0.139,0.169,0.142,0.119,0.167
+Curious,34,0.167,0.128,0.137,0.175,0.124,0.126,0.136,0.104
+Frustrated,21,0.208,0.194,0.196,0.195,0.17,0.175,0.178,0.146
+Neutral,6,0.083,0.128,0.128,0.083,0.09,0.09,0.09,0.083

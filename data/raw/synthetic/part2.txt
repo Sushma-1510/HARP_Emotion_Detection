@@ -1,0 +1,297 @@
+Frustrated|I've been trying to fix this bug for three hours and it still crashes.
+Frustrated|Why does my code work on my laptop but fail on the submission portal?!
+Frustrated|I keep getting the same wrong answer no matter what I try.
+Frustrated|This compiler error makes no sense and I'm so done with it.
+Frustrated|ugh the lab equipment broke again and we lost the whole session
+Frustrated|I redid this question five times and I'm still stuck.
+Frustrated|The online portal crashed right as I was submitting. Unbelievable.
+Frustrated|I'm sick of this assignment, nothing works.
+Frustrated|Every time I fix one error, two more appear.
+Frustrated|I studied so hard and still got a low mark, it's so annoying.
+Frustrated|The instructions keep changing and I have to redo everything.
+Frustrated|I can't get the simulation to converge no matter what parameters I use.
+Frustrated|Why is this so hard?? I've watched every tutorial.
+Frustrated|My group members haven't done anything and I'm stuck doing it all.
+Frustrated|This proof is going nowhere and I've wasted the whole evening.
+Frustrated|The autograder keeps failing me on a hidden test case and won't tell me why.
+Frustrated|I'm annoyed that the solution manual just skips the hard part.
+Frustrated|Stuck on question 4 for two days now. I give up for today.
+Frustrated|Nothing I do fixes the import error, I've tried everything online.
+Frustrated|I'm fed up with these vague assignment rubrics.
+Frustrated|Why won't this circuit work?! I've checked every wire twice.
+Frustrated|The feedback just says 'wrong approach' with no explanation.
+Frustrated|My laptop keeps freezing every time I run the model. So irritating.
+Frustrated|I've rewritten this essay intro six times and hate every version.
+Frustrated|i swear this question is impossible
+Frustrated|I've been staring at this integral for an hour and I'm getting angry.
+Frustrated|The library wifi keeps dropping and I can't download the dataset.
+Frustrated|I followed the steps exactly and it still doesn't work. What is wrong.
+Frustrated|This is the third time the lecture recording has no audio.
+Frustrated|I keep losing marks for formatting instead of content, so annoying.
+Frustrated|My program runs forever and I can't figure out where it hangs.
+Frustrated|I'm tired of failing these practice tests over and over.
+Frustrated|The TA marked my correct answer as wrong and won't respond.
+Frustrated|I've spent all weekend on this and made zero progress.
+Frustrated|Seriously, why does the merge conflict keep coming back?
+Frustrated|Can't get the git push to work, keeps rejecting it. Done with this.
+Frustrated|The textbook has an error and it wasted hours of my time.
+Frustrated|No matter how I set up the equations, they don't balance.
+Frustrated|I'm frustrated, I understand the theory but can't apply it.
+Frustrated|This website for the assignment is so badly designed.
+Frustrated|My answers are always slightly off and I can't find the mistake.
+Frustrated|I've asked three people and nobody can explain why my code fails.
+Frustrated|The deadline was moved earlier without warning, so unfair.
+Frustrated|Segmentation fault. Again. For the tenth time.
+Frustrated|The professor rushes through everything and then blames us.
+Frustrated|I'm irritated that we have to redo the whole experiment because of one reading.
+Frustrated|Why is the expected output different by one decimal place?! Ugh.
+Frustrated|This problem set is eating my whole week and I'm getting nowhere.
+Frustrated|I hate how this software keeps crashing during the exam practice.
+Frustrated|I keep forgetting the steps halfway through and have to restart.
+Frustrated|Tried every trick for this limit and none of them work.
+Frustrated|I'm so annoyed, the dataset link in the assignment is broken.
+Frustrated|Even after the extra class I still can't solve these. Really frustrating.
+Frustrated|My presentation slides got corrupted the night before. Great.
+Frustrated|I'm stuck in an infinite loop, literally and emotionally.
+Frustrated|Why does every online solution use a different method than ours?
+Frustrated|I can't make the regression work, the errors are huge every time.
+Frustrated|This is so irritating, the question has a typo and nobody fixed it.
+Frustrated|I put in so much effort on this project and it still failed the demo.
+Frustrated|The API keeps returning errors and the docs are useless.
+Frustrated|I'm losing my patience with this proof.
+Frustrated|The grading is so inconsistent, I don't know what they want.
+Frustrated|I keep making silly mistakes and losing marks, it's maddening.
+Frustrated|Spent 2 hours installing the software and it still won't open.
+Frustrated|My teammates keep changing the code without telling me.
+Frustrated|I'm stuck and annoyed and I don't know what else to try.
+Frustrated|Why does this function return undefined?! I've returned the value!
+Frustrated|I can't keep up with the speed of this class, it's so frustrating.
+Frustrated|The lab manual is wrong and we only found out after the experiment.
+Frustrated|Another failed build. I'm about to throw my laptop.
+Frustrated|I've been on this one question all night, I'm so frustrated.
+Frustrated|bro why is my output printing twice
+Frustrated|I did everything the video said and mine still looks different.
+Frustrated|I'm annoyed that the hints don't actually help.
+Frustrated|My essay got marked down for points I clearly made.
+Frustrated|Nothing compiles and the error messages are cryptic.
+Frustrated|The same question keeps tripping me up and it's driving me crazy.
+Frustrated|My experiment results are all over the place and I can't redo it.
+Frustrated|I'm fed up of rewriting this code for every small change.
+Frustrated|This keeps happening and I can't find the cause.
+Frustrated|I've debugged line by line and still can't see the problem.
+Frustrated|Stuck on the same step for ages, this is so annoying.
+Frustrated|The calculator gives a different answer every time, what?!
+Frustrated|I can't believe I lost all my notes because the app didn't save.
+Frustrated|Why is everything due on the same day?
+Frustrated|I'm getting really frustrated with how unclear the feedback is.
+Frustrated|My program works for small inputs but times out on large ones and I can't fix it.
+Frustrated|This exercise has wasted my entire afternoon.
+Frustrated|I keep hitting a wall with this concept no matter how I study it.
+Frustrated|The simulator crashed and I lost two hours of work.
+Frustrated|I'm frustrated that my answer is right but in the wrong format.
+Frustrated|Still stuck. Still annoyed. Still no idea.
+Frustrated|I can't stand how long this dataset takes to load every single time.
+Frustrated|I've tried three different methods and all of them fail.
+Frustrated|This problem is driving me up the wall.
+Frustrated|I'm so tired of this error, I've googled it a hundred times.
+Frustrated|The marking scheme was never shared and now we lost marks for it.
+Frustrated|I did all the work and the file upload failed at the deadline.
+Frustrated|Why does this proof require a trick nobody taught us?
+Frustrated|I'm angry at myself for not getting this after so much practice.
+Anxious|My exam is tomorrow and I feel like I'm going to fail.
+Anxious|I'm really worried about my GPA after this semester.
+Anxious|The deadline is in 6 hours and I've barely started, panicking.
+Anxious|I get nervous every time I have to present in front of the class.
+Anxious|What if I blank out during the viva?
+Anxious|I'm stressed about the placement interviews next week.
+Anxious|My hands shake whenever I open the question paper.
+Anxious|I'm scared I won't pass this course and will have to repeat it.
+Anxious|I can't sleep because I keep thinking about the finals.
+Anxious|I'm so behind on the syllabus and the exam is in three days.
+Anxious|What if my project doesn't work during the demo?
+Anxious|I'm worried the professor will think my question is stupid.
+Anxious|There's so much to study and I feel overwhelmed and scared.
+Anxious|I'm nervous about getting my results back.
+Anxious|The pressure of this semester is getting to me.
+Anxious|My parents expect top marks and I'm terrified of letting them down.
+Anxious|i have 4 exams this week and i'm freaking out
+Anxious|What if I misread the question in the exam like last time?
+Anxious|I'm anxious about submitting, what if I've missed something important?
+Anxious|I keep worrying that I'm not smart enough for this course.
+Anxious|Mock test scores are low and the real exam is soon, I'm worried.
+Anxious|I'm stressed about the coding test, I always panic under time limits.
+Anxious|I feel uneasy about the group project grade depending on others.
+Anxious|What if I run out of time in the exam again?
+Anxious|I'm nervous about asking questions in class.
+Anxious|I'm worried I've chosen the wrong subject for my career.
+Anxious|My heart races just thinking about the oral exam.
+Anxious|The thesis submission is close and I'm panicking about the results chapter.
+Anxious|I'm scared of failing the practical exam.
+Anxious|I'm stressed that I won't finish revising in time.
+Anxious|Everyone else seems ahead and I'm worried I'm falling behind.
+Anxious|I keep checking the portal, terrified of seeing my grades.
+Anxious|I'm afraid I'll forget everything once I sit for the exam.
+Anxious|The internship application deadline is stressing me out.
+Anxious|I'm worried this one bad grade will ruin everything.
+Anxious|Presentation tomorrow and I can't stop worrying about it.
+Anxious|I'm nervous my code will fail the hidden test cases.
+Anxious|So much pressure to get a good rank, I feel anxious all the time.
+Anxious|What if the questions are from the chapters I skipped?
+Anxious|I'm worried about the attendance shortage affecting my exam eligibility.
+Anxious|I panic whenever I see a long question in the paper.
+Anxious|I'm anxious about the entrance exam, there's too much competition.
+Anxious|I'm afraid my answer was wrong and I'll lose a lot of marks.
+Anxious|The countdown to the finals is making me really nervous.
+Anxious|I'm worried I won't understand anything in the advanced course.
+Anxious|I feel sick before every test.
+Anxious|What if my supervisor rejects my research proposal?
+Anxious|I'm stressed because my backlog subjects are piling up.
+Anxious|I'm scared to submit my essay because it might not be good enough.
+Anxious|I'm worried that my lab results are wrong and I'll fail the report.
+Anxious|The thought of the semester exams is keeping me up at night.
+Anxious|I'm nervous about the interview questions on data structures.
+Anxious|I feel like I'll never be ready for this exam.
+Anxious|I'm anxious because the professor said this test decides our final grade.
+Anxious|What if I don't get placed like my seniors?
+Anxious|I'm stressing over the plagiarism check, what if it flags my work?
+Anxious|I'm afraid I won't remember the formulas under pressure.
+Anxious|i'm so tense about tomorrow's quiz
+Anxious|I'm worried I'm studying the wrong way and wasting time.
+Anxious|My scholarship depends on this grade and I'm really nervous.
+Anxious|I'm terrified of speaking during the seminar.
+Anxious|I'm worried the exam will be much harder than the practice tests.
+Anxious|Deadlines everywhere and I'm panicking about all of them.
+Anxious|I'm nervous about the first day of the advanced lab.
+Anxious|I'm stressed that I don't have enough time to cover everything.
+Anxious|I feel anxious every time the teacher calls on me.
+Anxious|What if I fail this and lose the year?
+Anxious|I'm worried about how my project will be judged by the external examiner.
+Anxious|My mind goes blank whenever I'm under exam pressure.
+Anxious|I'm scared I'll make mistakes in the final submission.
+Anxious|The results come out tomorrow and I'm a nervous wreck.
+Anxious|I'm worried because I didn't understand half the syllabus.
+Anxious|I'm anxious about the competitive exam next month.
+Anxious|I'm stressing about whether my answers were long enough.
+Anxious|I'm so nervous about the code review with my mentor.
+Anxious|What if I'm not good enough for the masters program?
+Anxious|I'm worried my laptop will crash during the online exam.
+Anxious|Too much to learn, too little time, I'm really stressed.
+Anxious|I'm afraid of disappointing my teacher with my results.
+Anxious|The viva panel is strict and I'm already nervous.
+Anxious|I keep worrying that I'll get a supplementary in maths.
+Anxious|I'm nervous I'll freeze during the hackathon pitch.
+Anxious|I feel pressure to be perfect in every assignment.
+Anxious|I'm worried I won't be able to catch up after being sick.
+Anxious|What if the examiner asks something I didn't prepare?
+Anxious|I'm anxious about the comprehensive exam covering four years of material.
+Anxious|I'm stressed and can't focus because of the upcoming tests.
+Anxious|My grades this year matter for higher studies and I'm worried.
+Anxious|I'm nervous to show my professor my progress.
+Anxious|I'm afraid my research results won't be significant.
+Anxious|I'm so worried about the final project deadline next Friday.
+Anxious|The exam timetable is so packed I'm panicking.
+Anxious|I'm worried my English isn't good enough for the written exam.
+Anxious|I'm nervous about the surprise test the teacher mentioned.
+Anxious|Thinking about my backlog makes me anxious.
+Anxious|I'm worried I won't clear the cutoff.
+Anxious|I'm terrified this assignment will bring down my overall grade.
+Neutral|What is the time complexity of merge sort?
+Neutral|Can you explain what a primary key is?
+Neutral|What's the formula for the area of a trapezium?
+Neutral|When is the assignment due?
+Neutral|I have a doubt: what is the unit of electric flux?
+Neutral|Please share the notes for chapter 4.
+Neutral|What does the term 'opportunity cost' mean?
+Neutral|How many marks is this question worth?
+Neutral|Is the lab on Monday or Tuesday this week?
+Neutral|Give me an example of a polymorphic function.
+Neutral|What's the boiling point of ethanol?
+Neutral|Can you list the steps of the scientific method?
+Neutral|Which chapters are included in the midterm syllabus?
+Neutral|What is the difference between RAM and ROM?
+Neutral|Define a binary search tree.
+Neutral|How do I declare an array in C?
+Neutral|What's the capital formula for compound interest?
+Neutral|Summarise the main points of the lecture on photosynthesis.
+Neutral|What is the SI unit of pressure?
+Neutral|Can you give me the syntax for a Python dictionary?
+Neutral|Explain the water cycle briefly.
+Neutral|What are the four types of chemical bonds?
+Neutral|What is Ohm's law?
+Neutral|How long should the essay be?
+Neutral|What is a stack data structure?
+Neutral|Can you convert 101101 from binary to decimal?
+Neutral|What does HTTP stand for?
+Neutral|Give the definition of a function in mathematics.
+Neutral|What topics will the quiz cover?
+Neutral|Which reference style should we use for the report?
+Neutral|What is the derivative of sin x?
+Neutral|Please explain the structure of an atom.
+Neutral|What is the difference between a virus and a bacterium?
+Neutral|How do I calculate the mean of these numbers?
+Neutral|What is meant by GDP?
+Neutral|Can you show the pseudocode for linear search?
+Neutral|What's the next topic after linked lists?
+Neutral|What are the properties of a parallelogram?
+Neutral|What is the role of mitochondria?
+Neutral|What does SQL SELECT do?
+Neutral|Tell me the formula for kinetic energy.
+Neutral|Is the exam open book?
+Neutral|What are the main causes of the French Revolution?
+Neutral|What's the difference between speed and velocity?
+Neutral|Please give an example of a simple sentence.
+Neutral|How do I install numpy?
+Neutral|What are the layers of the OSI model?
+Neutral|What does pH measure?
+Neutral|Can you explain what an operating system does?
+Neutral|What is the integral of 1/x?
+Neutral|Where can I find last year's question papers?
+Neutral|What is the Big O of accessing an array element?
+Neutral|What is Newton's third law?
+Neutral|Can you give the steps to solve a quadratic equation?
+Neutral|What's the difference between a compiler and an interpreter?
+Neutral|What is supply and demand?
+Neutral|Can you explain what a loop is?
+Neutral|What's the molar mass of water?
+Neutral|What time does the tutorial start tomorrow?
+Neutral|What is a hypothesis?
+Neutral|What does the 'static' keyword do in Java?
+Neutral|How many credits is this course?
+Neutral|What is the Pythagorean theorem?
+Neutral|What are the types of machine learning?
+Neutral|Explain the concept of inflation.
+Neutral|What does a router do?
+Neutral|What's the difference between weather and climate?
+Neutral|How is standard deviation calculated?
+Neutral|What is a prime number?
+Neutral|Can you give me the formula for the volume of a sphere?
+Neutral|What is the function of the cell membrane?
+Neutral|What is an API?
+Neutral|What is the passive voice of this sentence: 'She wrote the letter'?
+Neutral|Can you explain the term 'recursion'?
+Neutral|How do I format a table in LaTeX?
+Neutral|What is the speed of light?
+Neutral|What is the purpose of an abstract in a research paper?
+Neutral|What are the steps in the software development life cycle?
+Neutral|What does the 'git clone' command do?
+Neutral|What is a matrix determinant?
+Neutral|Which textbook is recommended for this course?
+Neutral|What is meant by biodiversity?
+Neutral|What does CSS stand for?
+Neutral|What's the formula for density?
+Neutral|How do I write a for loop in JavaScript?
+Neutral|What is a null hypothesis?
+Neutral|What are the main parts of a computer?
+Neutral|Can you explain how to find the median?
+Neutral|What is an object in object-oriented programming?
+Neutral|What does the mitochondria produce?
+Neutral|What are the rules for significant figures?
+Neutral|What is a linked list?
+Neutral|What's the difference between a list and an array in Python?
+Neutral|What is the chemical formula of glucose?
+Neutral|Can you explain what a firewall is?
+Neutral|What does the return statement do?
+Neutral|What's the definition of momentum?
+Neutral|Please give me the outline of unit 3.
+Neutral|What is a sorting algorithm?
+Neutral|What is the format for the lab record?

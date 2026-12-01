@@ -1,0 +1,36 @@
+text,emotion,source,split,go,message_id,original,orig_language,crying_emoticon,lab,task,question_type,cs1qa_split,has_cue,sampled,text_translation,ann_human,ann_llm_openai_gpt-oss-120b,ann_llm_qwen_qwen3.8-27b,label
+What if I fail this and lose the year?,Anxious,synthetic_llm,test_syn,,A0000,,,,,,,,,,,,,,5
+I'm nervous about the surprise test the teacher mentioned.,Anxious,synthetic_llm,test_syn,,A0001,,,,,,,,,,,,,,5
+"The deadline is in 6 hours and I've barely started, panicking.",Anxious,synthetic_llm,test_syn,,A0002,,,,,,,,,,,,,,5
+I'm so worried about the final project deadline next Friday.,Anxious,synthetic_llm,test_syn,,A0003,,,,,,,,,,,,,,5
+I'm nervous about the interview questions on data structures.,Anxious,synthetic_llm,test_syn,,A0004,,,,,,,,,,,,,,5
+These drills are too basic for where I'm at.,Bored,synthetic_llm,test_syn,,A0005,,,,,,,,,,,,,,0
+Feels like we're wasting time on trivial stuff before the real content.,Bored,synthetic_llm,test_syn,,A0006,,,,,,,,,,,,,,0
+We spent the whole hour on how to install Python. I've used it for two years.,Bored,synthetic_llm,test_syn,,A0007,,,,,,,,,,,,,,0
+slide 74 and he is still on the introduction ðŸ˜´,Bored,synthetic_llm,test_syn,,A0008,,,,,,,,,,,,,,0
+Nothing in this module feels relevant to anything I want to do.,Bored,synthetic_llm,test_syn,,A0009,,,,,,,,,,,,,,0
+I think I've nailed the concept of eigenvalues now.,Confident,synthetic_llm,test_syn,,A0010,,,,,,,,,,,,,,1
+"That makes total sense, I can take it from here.",Confident,synthetic_llm,test_syn,,A0011,,,,,,,,,,,,,,1
+"Today I helped three classmates with this topic, I really know it.",Confident,synthetic_llm,test_syn,,A0012,,,,,,,,,,,,,,1
+Totally get how backpropagation works now.,Confident,synthetic_llm,test_syn,,A0013,,,,,,,,,,,,,,1
+"This topic is my strength now, bring on the exam.",Confident,synthetic_llm,test_syn,,A0014,,,,,,,,,,,,,,1
+I keep getting confused between velocity and acceleration graphs.,Confused,synthetic_llm,test_syn,,A0015,,,,,,,,,,,,,,2
+I thought I understood it but this example contradicts what I learned.,Confused,synthetic_llm,test_syn,,A0016,,,,,,,,,,,,,,2
+How do you know when a series converges?,Confused,synthetic_llm,test_syn,,A0017,,,,,,,,,,,,,,2
+Not sure I understand the theorem's conditions.,Confused,synthetic_llm,test_syn,,A0018,,,,,,,,,,,,,,2
+I'm not sure if I should use a t-test or a chi-square test.,Confused,synthetic_llm,test_syn,,A0019,,,,,,,,,,,,,,2
+What does a career using this subject look like?,Curious,synthetic_llm,test_syn,,A0020,,,,,,,,,,,,,,3
+How did people calculate pi before computers?,Curious,synthetic_llm,test_syn,,A0021,,,,,,,,,,,,,,3
+Can this data structure be used for a spell checker?,Curious,synthetic_llm,test_syn,,A0022,,,,,,,,,,,,,,3
+I'm curious what happens inside the CPU during a single clock cycle.,Curious,synthetic_llm,test_syn,,A0023,,,,,,,,,,,,,,3
+Why are some materials superconductors?,Curious,synthetic_llm,test_syn,,A0024,,,,,,,,,,,,,,3
+My essay got marked down for points I clearly made.,Frustrated,synthetic_llm,test_syn,,A0025,,,,,,,,,,,,,,4
+Spent 2 hours installing the software and it still won't open.,Frustrated,synthetic_llm,test_syn,,A0026,,,,,,,,,,,,,,4
+My laptop keeps freezing every time I run the model. So irritating.,Frustrated,synthetic_llm,test_syn,,A0027,,,,,,,,,,,,,,4
+Why won't this circuit work?! I've checked every wire twice.,Frustrated,synthetic_llm,test_syn,,A0028,,,,,,,,,,,,,,4
+This problem set is eating my whole week and I'm getting nowhere.,Frustrated,synthetic_llm,test_syn,,A0029,,,,,,,,,,,,,,4
+Please explain the structure of an atom.,Neutral,synthetic_llm,test_syn,,A0030,,,,,,,,,,,,,,6
+Can you show the pseudocode for linear search?,Neutral,synthetic_llm,test_syn,,A0031,,,,,,,,,,,,,,6
+What's the molar mass of water?,Neutral,synthetic_llm,test_syn,,A0032,,,,,,,,,,,,,,6
+What is the role of mitochondria?,Neutral,synthetic_llm,test_syn,,A0033,,,,,,,,,,,,,,6
+Please give an example of a simple sentence.,Neutral,synthetic_llm,test_syn,,A0034,,,,,,,,,,,,,,6

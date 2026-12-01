@@ -1,0 +1,108 @@
+{
+  "temperature": 0.9100058953066804,
+  "val": {
+    "macro_f1": 0.7105344917896323,
+    "accuracy": 0.704323570432357,
+    "ece_raw": 0.04817151025446412,
+    "ece_calibrated": 0.044227364895935074,
+    "per_class_f1": {
+      "Bored": 0.8235,
+      "Confident": 0.5646,
+      "Confused": 0.6337,
+      "Curious": 0.7083,
+      "Frustrated": 0.7402,
+      "Anxious": 0.809,
+      "Neutral": 0.6944
+    }
+  },
+  "test_go": {
+    "macro_f1": 0.6564311081379361,
+    "accuracy": 0.6730205278592375,
+    "ece_raw": 0.02492219238532068,
+    "ece_calibrated": 0.02895763403118325,
+    "per_class_f1": {
+      "Bored": 0.0,
+      "Confident": 0.5,
+      "Confused": 0.6032,
+      "Curious": 0.7017,
+      "Frustrated": 0.7193,
+      "Anxious": 0.7657,
+      "Neutral": 0.6488
+    }
+  },
+  "test_real": {
+    "macro_f1": 0.3996135063831783,
+    "accuracy": 0.6466666666666666,
+    "ece_raw": 0.052403204695193994,
+    "ece_calibrated": 0.06501881969315898,
+    "per_class_f1": {
+      "Bored": 0.0,
+      "Confident": 0.0,
+      "Confused": 0.7733,
+      "Curious": 0.5714,
+      "Frustrated": 0.411,
+      "Anxious": 0.0,
+      "Neutral": 0.2424
+    }
+  },
+  "test_seed": {
+    "macro_f1": 0.856555023923445,
+    "accuracy": 0.86,
+    "ece_raw": 0.11507167530603976,
+    "ece_calibrated": 0.10259709783110386,
+    "per_class_f1": {
+      "Bored": 0.7368,
+      "Confident": 0.9091,
+      "Confused": 0.9,
+      "Curious": 1.0,
+      "Frustrated": 0.7368,
+      "Anxious": 0.0,
+      "Neutral": 0.0
+    }
+  },
+  "test_syn": {
+    "macro_f1": 0.8795921316991775,
+    "accuracy": 0.8793103448275862,
+    "ece_raw": 0.1402336840223895,
+    "ece_calibrated": 0.11800740281912522,
+    "per_class_f1": {
+      "Bored": 0.8261,
+      "Confident": 0.9583,
+      "Confused": 0.8,
+      "Curious": 0.8621,
+      "Frustrated": 0.8511,
+      "Anxious": 0.9796,
+      "Neutral": 0.88
+    }
+  },
+  "setA": {
+    "macro_f1": 0.8544733044733045,
+    "accuracy": 0.8571428571428571,
+    "ece_raw": 0.14505323958212818,
+    "ece_calibrated": 0.15672035498011982,
+    "per_class_f1": {
+      "Bored": 0.8,
+      "Confident": 0.8889,
+      "Confused": 0.75,
+      "Curious": 0.8333,
+      "Frustrated": 0.9091,
+      "Anxious": 1.0,
+      "Neutral": 0.8
+    }
+  },
+  "setB": {
+    "macro_f1": 0.4908088235294118,
+    "accuracy": 0.6533333333333333,
+    "ece_raw": 0.09089537381426202,
+    "ece_calibrated": 0.11153137064459778,
+    "per_class_f1": {
+      "Bored": 0.0,
+      "Confident": 0.0,
+      "Confused": 0.7882,
+      "Curious": 0.55,
+      "Frustrated": 0.5,
+      "Anxious": 0.0,
+      "Neutral": 0.125
+    }
+  }
+}
